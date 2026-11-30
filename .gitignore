@@ -1,0 +1,28 @@
+# ── Wiki ───────────────────────────────────────────────
+# Clon local del repo .wiki.git (tiene su propio historial)
+/wiki/
+
+# ── Material de clase ──────────────────────────────────
+# Se comparte por aparte como Clases.zip y se descomprime en contexto/
+/contexto/Clases/
+/contexto/Clases.zip
+
+# ── Sistema operativo ──────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Editores ───────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*~
+
+# ── Variables de entorno y secretos ────────────────────
+.env
+.env.*
+!.env.example
+
+# ── Temporales ─────────────────────────────────────────
+*.tmp
+*.log
