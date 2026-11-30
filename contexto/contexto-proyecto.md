@@ -11,10 +11,36 @@
   repositorio git aparte (`entregas-1-2-grupo-27.wiki.git`), con su propio historial
   y sus propios commits y push.
 - El repositorio principal (`.github/`, `docs/`, `scripts/`, `wiki-plantillas/`,
-  `README.md`) es **solo de consulta**: no se edita.
+  `README.md`) es **solo de consulta**: no se edita. Excepción: `.gitignore` y `contexto/` sí se
+  suben al repo principal, para que el equipo los reciba al clonar.
 - Todo el contexto del proyecto (decisiones, avances, pendientes, notas) se guarda
   en la carpeta `contexto/`, en Markdown.
-- `wiki/` está en `.gitignore` del repo principal (es un clon local independiente).
+- `wiki/`, `contexto/Clases/` y `contexto/Clases.zip` están en el `.gitignore` del repo principal.
+- **Lo que se agrega a la wiki va en _cursiva_.** En `01-Extension-Modelo-Verbal`, el texto que no
+  está en cursiva es el enunciado original del profesor y no se edita.
+
+### Regla para el asistente (IA): no decidir por su cuenta
+
+El asistente **no toma decisiones libremente**. Durante el desarrollo de cualquier tarea debe
+**preguntarle al usuario cada decisión** antes de aplicarla, presentándole las opciones y una
+recomendación.
+
+- **Qué cuenta como decisión:**
+  - Contenido: qué necesidades, requisitos, riesgos, medidas, umbrales, procesos o KPI incluir o
+    excluir, y cómo redactarlos.
+  - Interpretación: cuando la rúbrica, una plantilla o una instrucción admiten más de una lectura.
+  - Estructura: renombrar, reorganizar, crear o borrar páginas, archivos o secciones.
+  - Correcciones: arreglar algo hecho por el equipo, o resolver una inconsistencia.
+  - Acciones hacia afuera: commit, push, crear, editar o cerrar issues, publicar.
+- **Cómo preguntar:** con preguntas concretas y cortas, una por decisión, con 2 a 4 opciones y la
+  recomendada primero. Se pregunta **antes** de escribir, no después.
+- **Lo que sí puede hacer sin preguntar:** leer y consultar archivos, issues y material del curso;
+  verificar lo hecho (por ejemplo, que el texto original de `01` no cambió); proponer borradores en el
+  chat para revisión; actualizar la bitácora y los pendientes de `contexto/` para reflejar lo que el
+  usuario ya decidió.
+- **Si una tarea tiene muchas decisiones:** se agrupan en una sola ronda de preguntas al inicio, en
+  lugar de decidir sobre la marcha.
+- Las decisiones tomadas se registran en la bitácora (sección 8), para que no se vuelvan a preguntar.
 
 ### Archivos de esta carpeta
 
@@ -278,9 +304,9 @@ gh label list -R $R
 
 - [ ] Confirmar número de integrantes (4 o 5) y llenar el reparto de *tailoring* en `Home.md`.
 - [x] Completar `02d` con las necesidades del resto de interesados y unificar IDs `N-x`.
-- [ ] Commit y push de los agregados en cursiva de `01`, `02c` y `02d` (pendiente de aprobación).
+- [x] Commit y push de los agregados en cursiva de `01`, `02c` y `02d` (wiki `49c81cc`, `9317f70`, `d39652b`).
 - [x] Compartir `contexto/`: se sube al repo principal, menos `contexto/Clases/`, que va en `.gitignore` y se reparte como `contexto/Clases.zip` (8,3 MB, también ignorado).
-- [ ] Hacer commit y push del `.gitignore` y de `contexto/` en el repo principal (lo hace Samuel Andrade).
+- [x] Commit y push del `.gitignore` y de `contexto/` en el repo principal (`0eaabce`).
 - [x] Pagos (N-16, NI-20, NI-21) declarados como extensión en `01`. Falta agregar la pasarela de pagos como interfaz en `02e`.
 - [x] Intervalo del antifraude unificado en `01`: **aleatorio, entre 10 y 30 minutos** (decisión del equipo, 2026-11-29).
 - [x] Secciones "Funcionalidad adicional", "Requisito de calidad asociado" y "Justificación" de `01` puestas en cursiva.
@@ -296,10 +322,11 @@ gh label list -R $R
 | Fecha | Cambio |
 |---|---|
 | 2026-11-29 | Se crea este archivo de contexto a partir del repo, la wiki y el estado de GitHub |
+| 2026-11-29 | Nueva regla de trabajo: el asistente no decide por su cuenta y le pregunta al usuario cada decisión (sección 1) |
 | 2026-11-29 | `contexto/Clases/` y `contexto/Clases.zip` se agregan a `.gitignore`. Se crea `Clases.zip` para repartirlo a mano. La guía de instalación se actualiza: ya no hace falta `.git/info/exclude` |
 | 2026-11-29 | Se crea `guia-instalacion-equipo.md`. Se detecta que `.gitignore` (con `/wiki/`) y `contexto/` no están en GitHub; la guía usa `.git/info/exclude` para no modificar el repo principal |
-| 2026-11-29 | Wiki (local, sin push): `01-Extension-Modelo-Verbal` ampliado en cursiva para respaldar N-01–N-18 y NI-01–NI-43 (pagos, consentimiento y privacidad de la cámara, discapacidad auditiva, moderación, analítica, cuentas y permisos, apelación de calificaciones, banco de preguntas, vigencia y registro corto para empresas). Se verificó que el texto no cursivo (original) no cambió |
-| 2026-11-29 | Wiki (local, sin push): `02c` +N-17 (calificación objetiva) y N-18 (dispositivos y navegadores); `02d` +NI-27 a NI-43. Todo en cursiva. Para entonces el equipo ya había llevado `02c` hasta N-16 y `02d` hasta NI-26 |
+| 2026-11-29 | Wiki: `01-Extension-Modelo-Verbal` ampliado en cursiva para respaldar N-01–N-18 y NI-01–NI-43 (pagos, consentimiento y privacidad de la cámara, discapacidad auditiva, moderación, analítica, cuentas y permisos, apelación de calificaciones, banco de preguntas, vigencia y registro corto para empresas). Se verificó que el texto no cursivo (original) no cambió |
+| 2026-11-29 | Wiki: `02c` +N-17 (calificación objetiva) y N-18 (dispositivos y navegadores); `02d` +NI-27 a NI-43. Todo en cursiva. Para entonces el equipo ya había llevado `02c` hasta N-16 y `02d` hasta NI-26 |
 | 2026-11-29 | Se crea `plan-entrega-1.md` (propuesta de reparto para 4 integrantes; pendiente confirmar en la Reunión 1) |
 | 2026-11-29 | Se crea `excepciones.md` con EXC-01 (actores: solo con necesidades directas con el software) |
 | 2026-11-29 | Se agregan las rúbricas (transcritas) y las clases (convertidas) a Markdown, más `indice-material-curso.md` y el resumen de calificación (sección 1b) |

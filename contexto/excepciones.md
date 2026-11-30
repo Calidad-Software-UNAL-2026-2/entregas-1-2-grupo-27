@@ -1,4 +1,4 @@
-# Excepciones e indicaciones del profesor
+# Excepciones
 
 > Indicaciones del profesor que **modifican o prevalecen sobre** lo que dicen la rúbrica, las
 > plantillas de la wiki o las normas. Si algo de este archivo contradice otra fuente, **manda este
