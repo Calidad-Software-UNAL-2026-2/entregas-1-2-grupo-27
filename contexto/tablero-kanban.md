@@ -24,7 +24,7 @@
 
 | 📋 Por hacer | 🔄 En progreso | 👀 En revisión | ✅ Hecho |
 |---|---|---|---|
-| **Martes 8 dic (hoy)**<br>• `K-01` 🔴 Reunión 1: arranque, pagos y `Home.md` *(Todos)*<br>• `K-02` Paso 2.5: `02e-Requisitos-Interfaz` *(`@pdanna632`)*<br>• `K-03` 🔴 Crear módulos `[MOD-01]`–`[MOD-09]` *(`@pdanna632`)*<br>• `K-04` RF `[MOD-01]`, `[MOD-09]` + RNF `[MOD-00]` *(`@pdanna632`)*<br>• `K-05` RF/RNF `[MOD-02]`, `[MOD-03]`, `[MOD-08]` *(`@jangelz-unal`)*<br>• `K-06` RF/RNF `[MOD-04]`, `[MOD-05]` *(`@saandrader19`)*<br>• `K-07` RF/RNF `[MOD-06]`, `[MOD-07]` *(`@sgutierrezbe`)*<br>• `K-08` ⚡ Adelanto citas normativas T5 y T6 *(`@saandrader19`, `@jangelz-unal`)*<br>• `K-09` ⚡ Plantillas PERT/Curva S, esqueleto 16326 y contrato *(`@sgutierrezbe`, `@jangelz-unal`, `@pdanna632`)*<br><br>**Miércoles 9 dic**<br>• `K-11` Paso 3: `03a` Mapa de procesos + diagrama *(`@saandrader19`)*<br>• `K-12` 🔴 Reunión 2: línea base P2, ciclo de vida y P7 prov. *(Todos)*<br>• `K-13` Paso 4.3: `04c` Ciclo de vida + diagrama *(`@saandrader19`)*<br>• `K-14` Paso 3.3: GitHub Actions → `docs/mapa-procesos.md` *(`@saandrader19`)*<br>• `K-15` 🔴 Paso 4.2: Diagrama EDT/WBS en `04b` *(`@jangelz-unal`)*<br>• `K-16` Paso 6.2a: Hoja de cálculo FPA *(`@jangelz-unal`)*<br>• `K-17` 🔴 Reunión 3: Planning Poker, riesgos e hitos *(Todos)*<br><br>**Jueves 10 dic**<br>• `K-18` Paso 5: Issues `[RSG-XX]` + cierre `05a` *(`@saandrader19` + Todos)*<br>• `K-19` 🔴 Paso 6: Milestones, `[ACT-XX]` PERT/CPM, Roadmap y cierre `06a` *(`@sgutierrezbe`, `@jangelz-unal`)*<br>• `K-20` Paso 6.4: Presupuesto, reservas y Curva S (`06b`) *(`@sgutierrezbe`)*<br>• `K-21` 🔴 Paso 7.1: `07a` 3 tablas + Reunión 4 Pareto *(`@pdanna632` + Todos)*<br>• `K-22` Paso 7: Proceso crítico 1 (`07c`, T7-1) *(`@pdanna632`)*<br>• `K-23` Paso 7: Proceso crítico 2 (`07d`, T7-2) *(`@sgutierrezbe`)*<br>• `K-24` Paso 7: Proceso crítico 3 (`07e`, T7-3 conjunto) *(Todos · coord. `@saandrader19`)*<br><br>**Viernes 11 dic**<br>• `K-25` Paso 8.3: Contrato (`08b`) *(`@pdanna632`)*<br>• `K-26` 🔴 Paso 8.2: PMP ISO 16326 (`08a`) *(`@jangelz-unal` + Todos)*<br>• `K-27` 🔴 Paso 8.1: Revisión cruzada en GitHub *(Todos)*<br>• `K-28` Cierre de `Home.md`, `_Sidebar.md`, índice `04b` y auditoría *(`@sgutierrezbe`)*<br>• `K-29` Reunión 5: Simulacro de sustentación *(Todos)* | • `K-10` Paso 4.1: `04b-Declaracion-Alcance` *(`@jangelz-unal` — borrador del 1 dic; falta alinear pagos y encuesta 1 h vs 2 h tras `K-01`)* | *(vacío)* | • `K-00a` Paso 1: `01-Extension-Modelo-Verbal` *(en cursiva; revisar pagos en `K-01`)*<br>• `K-00b` Pasos 2.1–2.3: `02b` (5 actores, EXC-01), `02c` (N-01–N-18), `02d` (NI-01–NI-43) |
+| **Martes 8 dic (hoy)**<br>• `K-01` 🔴 Reunión 1: arranque, reparto en `Home.md` y T7-3 *(Todos — pagos ya resuelto)*<br>• `K-04` RF `[MOD-01]` (`#2`), `[MOD-09]` (`#10`), `[MOD-10]` (`#11`) + RNF `[MOD-00]` (`#1`) *(`@pdanna632`)*<br>• `K-05` RF/RNF `[MOD-02]` (`#3`), `[MOD-03]` (`#4`), `[MOD-08]` (`#9`) *(`@jangelz-unal`)*<br>• `K-06` RF/RNF `[MOD-04]` (`#5`), `[MOD-05]` (`#6`) *(`@saandrader19`)*<br>• `K-07` RF/RNF `[MOD-06]` (`#7`), `[MOD-07]` (`#8`) *(`@sgutierrezbe`)*<br>• `K-08` ⚡ Adelanto citas normativas T5 y T6 *(`@saandrader19`, `@jangelz-unal`)*<br>• `K-09` ⚡ Plantillas PERT/Curva S, esqueleto 16326 y contrato *(`@sgutierrezbe`, `@jangelz-unal`, `@pdanna632`)*<br><br>**Miércoles 9 dic**<br>• `K-11` Paso 3: `03a` Mapa de procesos + diagrama *(`@saandrader19`)*<br>• `K-12` 🔴 Reunión 2: línea base P2, ciclo de vida y P7 prov. *(Todos)*<br>• `K-13` Paso 4.3: `04c` Ciclo de vida + diagrama *(`@saandrader19`)*<br>• `K-14` Paso 3.3: GitHub Actions → `docs/mapa-procesos.md` *(`@saandrader19`)*<br>• `K-15` 🔴 Paso 4.2: Diagrama EDT/WBS en `04b` *(`@jangelz-unal`)*<br>• `K-16` Paso 6.2a: Hoja de cálculo FPA *(`@jangelz-unal`)*<br>• `K-17` 🔴 Reunión 3: Planning Poker, riesgos e hitos *(Todos)*<br><br>**Jueves 10 dic**<br>• `K-18` Paso 5: Issues `[RSG-XX]` + cierre `05a` *(`@saandrader19` + Todos)*<br>• `K-19` 🔴 Paso 6: Milestones, `[ACT-XX]` PERT/CPM, Roadmap y cierre `06a` *(`@sgutierrezbe`, `@jangelz-unal`)*<br>• `K-20` Paso 6.4: Presupuesto, reservas y Curva S (`06b`) *(`@sgutierrezbe`)*<br>• `K-21` 🔴 Paso 7.1: `07a` 3 tablas + Reunión 4 Pareto *(`@pdanna632` + Todos)*<br>• `K-22` Paso 7: Proceso crítico 1 (`07c`, T7-1) *(`@pdanna632`)*<br>• `K-23` Paso 7: Proceso crítico 2 (`07d`, T7-2) *(`@sgutierrezbe`)*<br>• `K-24` Paso 7: Proceso crítico 3 (`07e`, T7-3 conjunto) *(Todos · coord. `@saandrader19`)*<br><br>**Viernes 11 dic**<br>• `K-25` Paso 8.3: Contrato (`08b`) *(`@pdanna632`)*<br>• `K-26` 🔴 Paso 8.2: PMP ISO 16326 (`08a`) *(`@jangelz-unal` + Todos)*<br>• `K-27` 🔴 Paso 8.1: Revisión cruzada en GitHub *(Todos)*<br>• `K-28` Cierre de `Home.md`, `_Sidebar.md`, índice `04b` y auditoría *(`@sgutierrezbe`)*<br>• `K-29` Reunión 5: Simulacro de sustentación *(Todos)* | • `K-10` Paso 4.1: `04b-Declaracion-Alcance` *(`@jangelz-unal` — pagos externos, encuesta 1 h y sobrecarga ≤300 ms ya alineados; falta validar consistencia final con RF/RNF)* | *(vacío)* | • `K-00a` Paso 1: `01-Extension-Modelo-Verbal` *(requisito antifraude actualizado a ≤300 ms, tildes/ñ corregidas en cursivas)*<br>• `K-00b` Pasos 2.1–2.3: `02b` (5 actores, EXC-01), `02c` (`N-01`–`N-08`), `02d` (`NI-01`–`NI-44`)<br>• `K-02` Paso 2.5: `02e-Requisitos-Interfaz` (`RI-01`–`RI-06`) *(`@pdanna632`)*<br>• `K-03` Módulos padre `#2 [MOD-01]` a `#11 [MOD-10]` creados y en Project #22 *(`@pdanna632`)* |
 
 > Leyenda: 🔴 = en ruta crítica o bloqueante del equipo · ⚡ = adelantable en paralelo desde hoy sin esperar dependencias.
 
@@ -135,32 +135,32 @@ flowchart TD
   - [ ] Confirmar que los 4 tienen `wiki/` clonada, `gh auth refresh -s project` y `contexto/Clases/`.
 
 ### K-02 · Paso 2.5 — Requisitos de interfaz (`02e-Requisitos-Interfaz`)
-- **Estado:** `Por hacer` · **Límite:** Martes 8 dic — 22:00
+- **Estado:** ✅ `Hecho` · **Límite:** Martes 8 dic — 22:00
 - **Paso rúbrica:** Paso 2.5 (12 % junto con RF/RNF)
 - **Encargado:** `@pdanna632` · **Revisor:** `@sgutierrezbe`
 - **Prerrequisitos:** `K-01` · **Desbloquea:** `K-12`
 - **Checklist:**
-  - [ ] Documentar en `wiki/02e-Requisitos-Interfaz.md` todas las interfaces externas: API de IA (calificación de respuestas abiertas, umbral >70 %), agente externo de reconocimiento facial/movimiento (antifraude), proveedor de 2FA, servicio de correo/notificaciones, generación/validación de QR (y pasarela de pagos si se mantiene en `K-01`).
-  - [ ] Verificar cumplimiento de `EXC-01`: los proveedores externos van aquí, no en `02b-Actores`.
-  - [ ] Hacer commit y push en `wiki/` desde la cuenta `@pdanna632`.
+  - [x] Documentar en `wiki/02e-Requisitos-Interfaz.md` las 6 interfaces externas (`RI-01` a `RI-06`): API de IA (respuestas abiertas >70 %), agente externo antifraude, pasarela de pagos externa, servicio 2FA, servicio de correo/notificaciones e interfaz de cámara/navegador.
+  - [x] Verificar cumplimiento de `EXC-01`: los proveedores externos van aquí, no en `02b-Actores`.
+  - [x] Hacer commit y push en `wiki/` desde la cuenta `@pdanna632` (`8e79482`).
 
-### K-03 · Paso 2.4 — Crear issues padres de módulos `[MOD-01]` a `[MOD-09]`
-- **Estado:** `Por hacer` · **Prioridad:** 🔴 Bloqueante · **Límite:** Martes 8 dic — 16:00
+### K-03 · Paso 2.4 — Crear issues padres de módulos `[MOD-01]` a `[MOD-10]`
+- **Estado:** ✅ `Hecho` · **Prioridad:** 🔴 Bloqueante · **Límite:** Martes 8 dic — 16:00
 - **Paso rúbrica:** Paso 2.4
 - **Encargado:** `@pdanna632` · **Revisor:** `@sgutierrezbe`
 - **Prerrequisitos:** `K-01` · **Desbloquea:** `K-04`, `K-05`, `K-06`, `K-07`
 - **Checklist:**
-  - [ ] Crear en GitHub Issues (formulario *Módulo del sistema*, label `tipo:modulo`) los 9 módulos: `[MOD-01]` Usuarios/2FA, `[MOD-02]` Certificaciones y exámenes, `[MOD-03]` Material de estudio, `[MOD-04]` Programación y presentación de examen, `[MOD-05]` Antifraude, `[MOD-06]` Calificación y resultados (IA), `[MOD-07]` Certificados y verificación QR, `[MOD-08]` Panel admin y reportes, `[MOD-09]` Soporte y apelaciones (ajustar si se agrega módulo de pagos).
-  - [ ] Confirmar que todos queden en Project #22 junto a `#1 [MOD-00] Transversal`.
+  - [x] Crear en GitHub Issues (label `tipo:modulo`) los **10 módulos**: `#2 [MOD-01]` Usuarios/2FA, `#3 [MOD-02]` Certificaciones y exámenes, `#4 [MOD-03]` Material de estudio, `#5 [MOD-04]` Programación y presentación de examen, `#6 [MOD-05]` Sistema antifraude, `#7 [MOD-06]` Calificación y resultados, `#8 [MOD-07]` Certificados y verificación (QR y código), `#9 [MOD-08]` Panel de administración y reportes, `#10 [MOD-09]` Soporte, reportes técnicos y apelaciones, `#11 [MOD-10]` Pagos y comisiones (pasarela externa).
+  - [x] Confirmar que todos queden en Project #22 junto a `#1 [MOD-00] Transversal`.
 
-### K-04 · Paso 2.4 — RF de `[MOD-01]` y `[MOD-09]` + RNF transversales (`[MOD-00]`)
+### K-04 · Paso 2.4 — RF de `[MOD-01]`, `[MOD-09]` y `[MOD-10]` + RNF transversales (`[MOD-00]`)
 - **Estado:** `Por hacer` · **Límite:** Martes 8 dic — 22:00
 - **Paso rúbrica:** Paso 2.4 (meta global ≥ 30 RF)
 - **Encargado:** `@pdanna632` · **Revisor:** `@sgutierrezbe`
 - **Prerrequisitos:** `K-03` · **Desbloquea:** `K-10`, `K-11`, `K-12`
 - **Checklist:**
-  - [ ] Crear desde `@pdanna632` 6–8 RF (historias de usuario + criterios de aceptación; solo los 5 actores de `EXC-01`) y asociarlos como sub-issues de `[MOD-01]` y `[MOD-09]`.
-  - [ ] Crear los RNF transversales bajo `[MOD-00]` (característica ISO, enunciado, métrica y umbral): carga <2 s (>20 Mbps), disponibilidad 99.9 %, MTBF ≥1000 h, MTTR <43 min/mes, TLS 1.3, 2FA, WCAG AA + texto para discapacidad auditiva, SUS ≥80, tasa éxito tareas >80 %, satisfacción >85 %, compatibilidad Chromium/Firefox/Safari, escalabilidad, complejidad ciclomática ≤12.
+  - [ ] Crear desde `@pdanna632` 9–11 RF (historias de usuario + criterios de aceptación; solo los 5 actores de `EXC-01`) y asociarlos como sub-issues de `#2 [MOD-01]`, `#10 [MOD-09]` y `#11 [MOD-10]` (Pagos y comisiones con pasarela externa).
+  - [ ] Crear los RNF transversales bajo `#1 [MOD-00]` (característica ISO, enunciado, métrica y umbral): carga <2 s (>20 Mbps), disponibilidad 99.9 %, MTBF ≥1000 h, MTTR <43 min/mes, TLS 1.3, 2FA, WCAG AA + texto para discapacidad auditiva, SUS ≥80, tasa éxito tareas >80 %, satisfacción >85 % (tras 1 h), compatibilidad Chromium/Firefox/Safari, escalabilidad, complejidad ciclomática ≤12.
   - [ ] Verificar que todos aparezcan agrupados bajo su padre en *Registro de Requisitos* (Project #22).
 
 ### K-05 · Paso 2.4 — RF y RNF de `[MOD-02]`, `[MOD-03]` y `[MOD-08]`
@@ -169,7 +169,7 @@ flowchart TD
 - **Encargado:** `@jangelz-unal` · **Revisor:** `@saandrader19`
 - **Prerrequisitos:** `K-03` · **Desbloquea:** `K-10`, `K-11`, `K-12`
 - **Checklist:**
-  - [ ] Crear desde `@jangelz-unal` 9–12 RF (3–4 por módulo, historia de usuario + criterios de aceptación, `EXC-01`): gestión de certificaciones/banco aleatorio de preguntas/vigencia (`[MOD-02]`), carga de material educativo <100 MB (`[MOD-03]`), panel administrativo, moderación de contenido, validación de instituciones/organismos y analítica (`[MOD-08]`).
+  - [ ] Crear desde `@jangelz-unal` 9–12 RF (3–4 por módulo, historia de usuario + criterios de aceptación, `EXC-01`): gestión de certificaciones/banco aleatorio de preguntas/vigencia (`#3 [MOD-02]`), carga de material educativo <100 MB (`#4 [MOD-03]`), panel administrativo, moderación de contenido, validación de instituciones/organismos y analítica (`#9 [MOD-08]`).
   - [ ] Crear RNF específicos de estos módulos (límite 100 MB, flujo ≤5 clics si aplica) y vincular cada issue como sub-issue de su módulo padre.
 
 ### K-06 · Paso 2.4 — RF y RNF de `[MOD-04]` y `[MOD-05]`
@@ -178,8 +178,8 @@ flowchart TD
 - **Encargado:** `@saandrader19` · **Revisor:** `@pdanna632`
 - **Prerrequisitos:** `K-03` · **Desbloquea:** `K-10`, `K-11`, `K-12`
 - **Checklist:**
-  - [ ] Crear desde `@saandrader19` 8–10 RF (historia de usuario + criterios de aceptación, `EXC-01`): programación de fecha, examen adaptativo (opción múltiple y abiertas), temporizador, autoguardado cada 5 s y envío ante caída de red (`[MOD-04]`); consentimiento de monitoreo, acceso a cámara, bloqueo de pestaña/ventana, gestos aleatorios cada 10–30 min, 3 acciones fraudulentas → cierre con nota 0 (`[MOD-05]`).
-  - [ ] Crear RNF específicos (falsos positivos antifraude <3 %, confidencialidad de grabaciones/registros biométricos) y vincular como sub-issues.
+  - [ ] Crear desde `@saandrader19` 8–10 RF (historia de usuario + criterios de aceptación, `EXC-01`): programación de fecha, examen adaptativo (opción múltiple y abiertas), temporizador, autoguardado cada 5 s y envío ante caída de red (`#5 [MOD-04]`); consentimiento de monitoreo, acceso a cámara, bloqueo de pestaña/ventana, gestos aleatorios cada 10–30 min, 3 acciones fraudulentas → cierre con nota 0 (`#6 [MOD-05]`).
+  - [ ] Crear RNF específicos (**sobrecarga del sistema antifraude ≤ 300 ms** en carga inicial y transición entre preguntas manteniendo < 2 s — **NO** usar falsos positivos de IA, descartado por el monitor —, y confidencialidad de grabaciones/registros biométricos) y vincular como sub-issues.
 
 ### K-07 · Paso 2.4 — RF y RNF de `[MOD-06]` y `[MOD-07]`
 - **Estado:** `Por hacer` · **Límite:** Martes 8 dic — 22:00
@@ -187,8 +187,8 @@ flowchart TD
 - **Encargado:** `@sgutierrezbe` · **Revisor:** `@jangelz-unal`
 - **Prerrequisitos:** `K-03` · **Desbloquea:** `K-10`, `K-11`, `K-12`
 - **Checklist:**
-  - [ ] Crear desde `@sgutierrezbe` 7–8 RF (historia de usuario + criterios de aceptación, `EXC-01`): calificación automática de opción múltiple, evaluación de respuestas abiertas vía API IA (>70 % compatibilidad), consulta de resultados por candidato/organismo (`[MOD-06]`); emisión de certificado digital con QR y código alfanumérico, registro corto de empresa externa y verificación de autenticidad/vigencia en ≤3 clics (`[MOD-07]`).
-  - [ ] Crear RNF específicos si aplican y vincular cada issue como sub-issue de `[MOD-06]` o `[MOD-07]`.
+  - [ ] Crear desde `@sgutierrezbe` 7–8 RF (historia de usuario + criterios de aceptación, `EXC-01`): calificación automática de opción múltiple, evaluación de respuestas abiertas vía API IA (>70 % compatibilidad), consulta de resultados por candidato/organismo (`#7 [MOD-06]`); emisión de certificado digital con QR y código alfanumérico, registro corto de empresa externa y verificación de autenticidad/vigencia en ≤3 clics (`#8 [MOD-07]`).
+  - [ ] Crear RNF específicos si aplican (sin incluir métricas de calidad de IA por indicación del monitor) y vincular cada issue como sub-issue de `#7 [MOD-06]` o `#8 [MOD-07]`.
 
 ### K-08 · Adelanto normativo: tablas con citas textuales de T5 (`05a`) y T6 (`06a`)
 - **Estado:** `Por hacer` · **Tipo:** ⚡ Paralelo desde hoy · **Límite:** Miércoles 9 dic — 12:00
@@ -365,7 +365,7 @@ flowchart TD
 - **Prerrequisitos:** `K-09`, `K-18`, `K-20` · **Desbloquea:** `K-26`, `K-27`
 - **Checklist:**
   - [ ] Redactar `wiki/08b-Contrato.md` con la estructura de Procesos de Acuerdo vista en clase.
-  - [ ] Adaptar cláusulas de alcance, entregables (beta mes 3 con 70 % RF, final mes 6), pagos/presupuesto (`06b`), SLA/calidad (<2 s, 99.9 %, <3 % falsos positivos), protección de datos biométricos, APIs externas, gestión de cambios, penalizaciones e incumplimiento a los riesgos reales de ProCertify.
+  - [ ] Adaptar cláusulas de alcance, entregables (beta mes 3 con 70 % RF, final mes 6), pagos/presupuesto (`06b`), SLA/calidad (<2 s, sobrecarga antifraude ≤300 ms, 99.9 %), protección de datos biométricos, APIs externas (IA, antifraude, pasarela de pagos externa), gestión de cambios, penalizaciones e incumplimiento a los riesgos reales de ProCertify.
 
 ### K-26 · Paso 8.2 — PMP consolidado ISO/IEC/IEEE 16326:2009 (`08a-PMP`)
 - **Estado:** `Por hacer` · **Prioridad:** 🔴 Crítica · **Límite:** Viernes 11 dic — 14:00
@@ -407,7 +407,7 @@ flowchart TD
 - **Prerrequisitos:** `K-28` · **Desbloquea:** Entrega lista
 - **Checklist:**
   - [ ] Practicar preguntas cruzadas: cada integrante defiende una sección que **no** escribió (requisitos, PERT/CPM, FPA, riesgos, tailoring 12207/CMMI, PMP 16326, contrato).
-  - [ ] Confirmar manejo de preguntas difíciles del dominio ProCertify (falsos positivos <3 %, privacidad de cámara, dependencia de API IA, brechas 16326).
+  - [ ] Confirmar manejo de preguntas difíciles del dominio ProCertify (sobrecarga antifraude ≤300 ms, privacidad de cámara, dependencia de API IA y pasarela externa, brechas 16326).
 
 ---
 

@@ -210,7 +210,7 @@ Estado comparado contra `wiki-plantillas/` (✅ con contenido del equipo, 🟡 p
 | 2 | `02c-Necesidades-Negocio` | ✅ | N-01 a N-08 (depuradas a intenciones de mercado según BABOK v3) |
 | 2 | `02d-Necesidades-Interesados` | ✅ | NI-01 a NI-44, trazadas a N-01–N-08 con los 5 actores |
 | 2 | `02e-Requisitos-Interfaz` | ✅ | RI-01 a RI-06 (IA, antifraude, pasarela de pagos externa, 2FA, correo/notificaciones, cámara/navegador) |
-| 2 | Issues de módulos y RF/RNF | 🟡 | Solo existe `#1 [MOD-00] Transversal`; no hay RF ni RNF |
+| 2 | Issues de módulos y RF/RNF | 🟡 | Creados `#1 [MOD-00]` a `#11 [MOD-10]` en Project #22 (10 módulos funcionales; `[MOD-10]` Pagos asignado a `@pdanna632`); faltan sub-issues RF y RNF |
 | 3 | `03a-Mapa-Procesos-Caracterizacion` | ⬜ | + correr el workflow de Actions para `docs/mapa-procesos.md` |
 | 4 | `04a-Tailoring-Normativo-Planificacion-Proyecto` | — | Material de referencia; no se edita |
 | 4 | `04b-Declaracion-Alcance` | 🟡 | Objetivos, restricciones y alcance alineados (≤ 300 ms antifraude, pasarela externa en alcance / desarrollo propio fuera de alcance, encuesta 1 h); falta imagen EDT |
@@ -325,6 +325,7 @@ gh label list -R $R
 
 | Fecha | Cambio |
 |---|---|
+| 2026-12-08 | GitHub Issues + `contexto/`: se crean los 10 issues padre de módulos `#2 [MOD-01]` a `#11 [MOD-10]` (incluyendo `#11 [MOD-10] Pagos y comisiones (pasarela externa)` asignado a `@pdanna632`), se vinculan todos al Project #22, y se actualizan `plan-entrega-1.md`, `tablero-kanban.md` y `contexto-proyecto.md` con los 10 módulos y el cambio de RNF antifraude (≤ 300 ms, sin métricas de IA) |
 | 2026-12-08 | Wiki (`01`, `02c`, `02d`, `02e`, `04b`): se reemplaza el requisito de calidad asociado del antifraude (< 3 % falsos positivos, descartado por indicación del monitor sobre métricas de IA) por sobrecarga ≤ 300 ms manteniendo < 2 s; se corrigen tildes y `ñ` en cursivas de `01`; se depura `02c` a 8 necesidades de negocio (`N-01`–`N-08`) según BABOK v3; se actualiza y completa `02d` (`NI-01`–`NI-44`) remapeada; se completa `02e` (`RI-01`–`RI-06`); y se alinea `04b` (≤ 300 ms, pasarela de pagos como servicio externo en alcance y desarrollo propio fuera de alcance, encuesta a 1 h) |
 | 2026-12-08 | Se crea `tablero-kanban.md` (Entrega 1 completa, Martes 8 → Viernes 11 dic, 29 tarjetas `K-01`–`K-29` + `K-00a`/`K-00b`) según decisiones del usuario: Draft items en Project #22 + respaldo en `contexto/`, reparto de `plan-entrega-1.md` con T7-3 conjunto, y tarea prioritaria `K-01` para alinear pagos (y encuesta 1 h vs 2 h) en `04b` |
 | 2026-11-29 | Se crea este archivo de contexto a partir del repo, la wiki y el estado de GitHub |

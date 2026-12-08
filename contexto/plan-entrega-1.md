@@ -10,11 +10,11 @@
 
 | Paso | Estado hoy |
 |---|---|
-| 1 Modelo verbal y extensión | ✅ Hecho |
-| 2 Actores y necesidades de negocio | ✅ Hecho |
-| 2 Necesidades de interesados | ✅ NI-01 a NI-43 |
-| 2 Requisitos de interfaz | ⬜ Vacío |
-| 2 Módulos, RF y RNF (issues) | ⬜ Solo existe `#1 [MOD-00] Transversal` |
+| 1 Modelo verbal y extensión | ✅ Hecho (requisito de calidad antifraude actualizado a sobrecarga ≤ 300 ms, manteniendo < 2 s) |
+| 2 Actores y necesidades de negocio | ✅ Hecho (`N-01` a `N-08`) |
+| 2 Necesidades de interesados | ✅ Hecho (`NI-01` a `NI-44`) |
+| 2 Requisitos de interfaz | ✅ Hecho (`RI-01` a `RI-06`) |
+| 2 Módulos, RF y RNF (issues) | 🟡 Creados los 11 issues padre (`#1 [MOD-00]` a `#11 [MOD-10]`) en Project #22; faltan sub-issues RF y RNF |
 | 3 a 8 | ⬜ Sin empezar |
 
 ## 2. Los ejercicios de *tailoring*: uno por persona
@@ -62,20 +62,21 @@ Para que cada uno deje evidencia en el historial, estas tareas no las hace solo 
 - **PMP:** Juan Pablo arma la estructura y consolida, y cada dueño redacta el resumen de las secciones de
   la ISO 16326 que cubren sus artefactos.
 
-### Propuesta de módulos y reparto de RF (meta: ≥ 30 RF)
+### Módulos creados (`#1` a `#11`) y reparto de RF (meta: ≥ 30 RF)
 
-| Módulo | Dueño de sus RF | Actor principal |
+| Issue / Módulo | Dueño de sus RF | Actor principal |
 |---|---|---|
-| `[MOD-00]` Transversal (RNF globales) | Danna | Todos |
-| `[MOD-01]` Usuarios, registro y autenticación (2FA) | Danna | Todos |
-| `[MOD-02]` Gestión de certificaciones y exámenes | Juan Pablo | Organismo de certificación |
-| `[MOD-03]` Material de estudio | Juan Pablo | Institución educativa |
-| `[MOD-04]` Programación y presentación del examen (temporizador, autoguardado) | Samuel A. | Candidato |
-| `[MOD-05]` Antifraude (cámara, gestos, bloqueo de pestaña) | Samuel A. | Candidato / Administrador |
-| `[MOD-06]` Calificación y resultados (IA para preguntas abiertas) | Samuel G. | Candidato / Organismo |
-| `[MOD-07]` Certificados y verificación (QR y código) | Samuel G. | Empresa externa |
-| `[MOD-08]` Panel de administración y reportes | Juan Pablo | Administrador |
-| `[MOD-09]` Soporte, reportes técnicos y apelaciones | Danna | Candidato / Administrador |
+| `#1 [MOD-00]` Transversal (RNF globales) | Danna (`@pdanna632`) | Todos |
+| `#2 [MOD-01]` Usuarios, registro y autenticación (2FA) | Danna (`@pdanna632`) | Todos |
+| `#3 [MOD-02]` Gestión de certificaciones y exámenes | Juan Pablo (`@jangelz-unal`) | Organismo de certificación |
+| `#4 [MOD-03]` Material de estudio | Juan Pablo (`@jangelz-unal`) | Institución educativa |
+| `#5 [MOD-04]` Programación y presentación del examen (temporizador, autoguardado) | Samuel A. (`@saandrader19`) | Candidato |
+| `#6 [MOD-05]` Sistema antifraude (cámara, gestos, bloqueo de pestaña, sobrecarga ≤ 300 ms) | Samuel A. (`@saandrader19`) | Candidato / Administrador |
+| `#7 [MOD-06]` Calificación y resultados (opción múltiple + IA para preguntas abiertas) | Samuel G. (`@sgutierrezbe`) | Candidato / Organismo |
+| `#8 [MOD-07]` Certificados y verificación (QR y código) | Samuel G. (`@sgutierrezbe`) | Empresa externa |
+| `#9 [MOD-08]` Panel de administración y reportes | Juan Pablo (`@jangelz-unal`) | Administrador |
+| `#10 [MOD-09]` Soporte, reportes técnicos y apelaciones | Danna (`@pdanna632`) | Candidato / Administrador |
+| `#11 [MOD-10]` Pagos y comisiones (pasarela externa) | Danna (`@pdanna632`) | Candidato / Organismo / Institución |
 
 Unos 3–4 RF por módulo dan más de 30. Recordar **EXC-01**: el "Como `<rol>`" de cada historia solo puede
 ser uno de los 5 actores directos.
