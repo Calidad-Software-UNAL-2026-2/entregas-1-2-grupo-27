@@ -1,7 +1,7 @@
 # Contexto del proyecto — Entregas 1 y 2 (Grupo 27)
 
 > Archivo de contexto de trabajo. Se actualiza a medida que avanza el proyecto.
-> Última actualización: 2026-11-29.
+> Última actualización: 2026-12-08.
 
 ---
 
@@ -49,6 +49,7 @@ recomendación.
 | `contexto-proyecto.md` | Este archivo: estado del proyecto, convenciones, pendientes |
 | [`guia-instalacion-equipo.md`](guia-instalacion-equipo.md) | Guía para el equipo: instalar Git y `gh`, autenticarse, clonar y anidar el repo y la wiki, flujo diario |
 | [`plan-entrega-1.md`](plan-entrega-1.md) | Reparto del trabajo de la Entrega 1 entre 4 personas, dependencias (serie/paralelo) y reuniones |
+| [`tablero-kanban.md`](tablero-kanban.md) | Tablero Kanban de Entrega 1 (Martes 8 → Viernes 11 dic 2026): 29 tarjetas, encargados, prerrequisitos, ruta crítica y detalle para Draft items del Project #22 |
 | [`excepciones.md`](excepciones.md) | Indicaciones del profesor que **prevalecen** sobre la rúbrica, las plantillas y las normas. Revisar antes de trabajar cada paso |
 | [`indice-material-curso.md`](indice-material-curso.md) | Índice de clases y rúbricas: qué trae cada una y a qué paso aplica |
 | [`Rubricas/RubricaEntrega1.md`](Rubricas/RubricaEntrega1.md), [`Rubricas/RubricaEntrega2.md`](Rubricas/RubricaEntrega2.md) | Rúbricas transcritas a Markdown (junto a los PDF originales) |
@@ -209,7 +210,7 @@ Estado comparado contra `wiki-plantillas/` (✅ con contenido del equipo, 🟡 p
 | 2 | Issues de módulos y RF/RNF | 🟡 | Solo existe `#1 [MOD-00] Transversal`; no hay RF ni RNF |
 | 3 | `03a-Mapa-Procesos-Caracterizacion` | ⬜ | + correr el workflow de Actions para `docs/mapa-procesos.md` |
 | 4 | `04a-Tailoring-Normativo-Planificacion-Proyecto` | — | Material de referencia; no se edita |
-| 4 | `04b-Declaracion-Alcance` | ⬜ | Objetivos, restricciones, alcance, EDT (imagen), índice de entregables (ya viene) |
+| 4 | `04b-Declaracion-Alcance` | 🟡 | Borrador de objetivos/restricciones/alcance subido por `jangelz-unal` (2026-12-01); falta imagen EDT y alinear 2 inconsistencias: pasarela de pagos (fuera de alcance vs `01`/`02c`) y encuesta de satisfacción (2 h vs 1 h en `01`) |
 | 4 | `04c-Modelo-Ciclo-Vida` | ⬜ | |
 | 5 | `05a-Intro-Gestion-Riesgos` + issues `[RSG-XX]` | ⬜ | Sin issues de riesgo |
 | 6 | `06a-Intro-Estimacion` (FPA + Planning Poker) | ⬜ | |
@@ -321,6 +322,7 @@ gh label list -R $R
 
 | Fecha | Cambio |
 |---|---|
+| 2026-12-08 | Se crea `tablero-kanban.md` (Entrega 1 completa, Martes 8 → Viernes 11 dic, 29 tarjetas `K-01`–`K-29` + `K-00a`/`K-00b`) según decisiones del usuario: Draft items en Project #22 + respaldo en `contexto/`, reparto de `plan-entrega-1.md` con T7-3 conjunto, y tarea prioritaria `K-01` para alinear pagos (y encuesta 1 h vs 2 h) en `04b` |
 | 2026-11-29 | Se crea este archivo de contexto a partir del repo, la wiki y el estado de GitHub |
 | 2026-11-29 | Nueva regla de trabajo: el asistente no decide por su cuenta y le pregunta al usuario cada decisión (sección 1) |
 | 2026-11-29 | `contexto/Clases/` y `contexto/Clases.zip` se agregan a `.gitignore`. Se crea `Clases.zip` para repartirlo a mano. La guía de instalación se actualiza: ya no hace falta `.git/info/exclude` |
