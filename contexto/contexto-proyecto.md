@@ -137,8 +137,11 @@ inscripción del candidato hasta la emisión de un certificado digital verificab
 Bloqueo de cambio de pestaña/ventana + reconocimiento facial que alerta sobre
 actividad sospechosa + solicitud aleatoria (cada 10–30 min) de un gesto físico
 (alzar las manos, saludar, aplaudir).
-**Requisito de calidad asociado:** tasa de falsos positivos del sistema de
-detección **< 3 %**.
+**Requisito de calidad asociado:** sobrecarga del sistema antifraude **≤ 300 ms**
+en la carga inicial del examen y la transición entre preguntas, manteniendo el tiempo
+total de respuesta **< 2 s** en condiciones óptimas de red (> 20 Mbps). *(Actualizado
+el 2026-12-08: se descartó el umbral de < 3 % de falsos positivos por indicación del
+monitor de no incluir requisitos de calidad asociados a IA).*
 
 ### Metas y requisitos de calidad cuantificados (insumo directo para la Entrega 2)
 
@@ -156,7 +159,7 @@ detección **< 3 %**.
 | Chromium, Firefox y Safari en versiones estables; varios dispositivos | Compatibilidad / Portabilidad (adaptabilidad) |
 | Escalabilidad ante más usuarios | Eficiencia de desempeño (capacidad) |
 | Complejidad ciclomática ≤ 12; documentación exhaustiva | Mantenibilidad (modificabilidad, analizabilidad) |
-| Falsos positivos del antifraude < 3 % | Adecuación funcional (corrección) / Ausencia de riesgo |
+| Sobrecarga del sistema antifraude ≤ 300 ms (carga inicial y transición entre preguntas, manteniendo total < 2 s con red > 20 Mbps) | Eficiencia de desempeño (comportamiento temporal) |
 
 ### Stack
 
@@ -164,26 +167,26 @@ Microservicios; backend en Java y Python; frontend en React; base de datos SQL;
 agentes externos vía API (IA para calificar respuestas abiertas, reconocimiento de
 movimiento para el antifraude).
 
-### Interfaces externas inferibles (para `02e-Requisitos-Interfaz`, aún vacía)
+### Interfaces externas (`02e-Requisitos-Interfaz`, RI-01 a RI-06)
 
-- Servicio de IA para comparar respuestas abiertas (API).
-- Agente de reconocimiento facial/movimiento para el antifraude (API).
-- Probables: correo/notificaciones, proveedor de 2FA, generación de QR. No hay
-  pasarela de pagos mencionada en el modelo verbal.
+- `RI-01`: Servicio externo de IA para evaluación de respuestas abiertas (API, > 70 %).
+- `RI-02`: Agente externo de reconocimiento facial y de movimiento (antifraude, API).
+- `RI-03`: Pasarela de pagos externa (servicio de terceros; ProCertify no construye pasarela propia).
+- `RI-04`: Servicio de autenticación en dos factores (2FA).
+- `RI-05`: Servicio de correo electrónico y notificaciones.
+- `RI-06`: Cámara del dispositivo y APIs del navegador web (interfaz hardware/cliente).
 
-### Necesidades del negocio (página `02c`)
+### Necesidades del negocio (página `02c`, depurada a N-01 a N-08)
 
-N-01 democratizar el acceso · N-02 credenciales confiables · N-03 transparencia e
-integridad (antifraude) · N-04 plataforma virtual para organismos · N-05 protección de
-datos · N-06 buena UX, accesibilidad y soporte · N-07 reducir costos · N-08 escalar a
-nuevos tipos de examen · N-09 espacio para material educativo · N-10 moderación de
-contenido · N-11 analítica para administradores · N-12 registro y permisos por perfil ·
-N-13 evaluación justa y apelaciones · N-14 disponibilidad y resiliencia · N-15 verificación
-de certificados para empresas · N-16 pasarela de pagos · _N-17 calificación objetiva_ ·
-_N-18 dispositivos y navegadores_ (en cursiva, lo agregado por Claude).
+`N-01` democratizar el acceso · `N-02` credenciales confiables y verificables · `N-03`
+transparencia, justicia e integridad (antifraude y equidad) · `N-04` plataforma virtual
+para organismos · `N-05` reducir costos eliminando presencialidad · `N-06` escalar a
+nuevas disciplinas y formatos de examen · `N-07` ambiente virtual para material educativo ·
+`N-08` modelo sostenible de recaudo y comisiones. *(Se excluyeron de `02c` los RNF y
+funcionalidades específicas para ceñirse a intenciones de mercado según BABOK v3).*
 
-Necesidades de los interesados (`02d`): NI-01 a NI-26 del equipo y _NI-27 a NI-43_
-agregadas. Los IDs ya están unificados en formato `N-01`.
+Necesidades de los interesados (`02d`): `NI-01` a `NI-44` remapeadas a `N-01`–`N-08`, con
+los 5 actores directos (`EXC-01`), completas respecto a `01` y sin duplicados.
 
 > Pagos (N-16, NI-20/NI-21): ya están declarados en `01` como extensión del equipo, en cursiva.
 > Falta registrar la pasarela como interfaz en `02e`.
@@ -204,13 +207,13 @@ Estado comparado contra `wiki-plantillas/` (✅ con contenido del equipo, 🟡 p
 | 1 | `01-Extension-Modelo-Verbal` | ✅ | Modelo verbal completo + funcionalidad adicional + requisito de calidad + justificación |
 | 2 | `02a-Tailoring-Normativo-Requisitos` | — | Material de referencia del curso (caso "Consultora Nova"); no se edita |
 | 2 | `02b-Actores` | ✅ | 5 actores |
-| 2 | `02c-Necesidades-Negocio` | ✅ | N-01 a N-18 |
-| 2 | `02d-Necesidades-Interesados` | ✅ | NI-01 a NI-43, con los 5 actores |
-| 2 | `02e-Requisitos-Interfaz` | ⬜ | Vacía |
+| 2 | `02c-Necesidades-Negocio` | ✅ | N-01 a N-08 (depuradas a intenciones de mercado según BABOK v3) |
+| 2 | `02d-Necesidades-Interesados` | ✅ | NI-01 a NI-44, trazadas a N-01–N-08 con los 5 actores |
+| 2 | `02e-Requisitos-Interfaz` | ✅ | RI-01 a RI-06 (IA, antifraude, pasarela de pagos externa, 2FA, correo/notificaciones, cámara/navegador) |
 | 2 | Issues de módulos y RF/RNF | 🟡 | Solo existe `#1 [MOD-00] Transversal`; no hay RF ni RNF |
 | 3 | `03a-Mapa-Procesos-Caracterizacion` | ⬜ | + correr el workflow de Actions para `docs/mapa-procesos.md` |
 | 4 | `04a-Tailoring-Normativo-Planificacion-Proyecto` | — | Material de referencia; no se edita |
-| 4 | `04b-Declaracion-Alcance` | 🟡 | Borrador de objetivos/restricciones/alcance subido por `jangelz-unal` (2026-12-01); falta imagen EDT y alinear 2 inconsistencias: pasarela de pagos (fuera de alcance vs `01`/`02c`) y encuesta de satisfacción (2 h vs 1 h en `01`) |
+| 4 | `04b-Declaracion-Alcance` | 🟡 | Objetivos, restricciones y alcance alineados (≤ 300 ms antifraude, pasarela externa en alcance / desarrollo propio fuera de alcance, encuesta 1 h); falta imagen EDT |
 | 4 | `04c-Modelo-Ciclo-Vida` | ⬜ | |
 | 5 | `05a-Intro-Gestion-Riesgos` + issues `[RSG-XX]` | ⬜ | Sin issues de riesgo |
 | 6 | `06a-Intro-Estimacion` (FPA + Planning Poker) | ⬜ | |
@@ -311,7 +314,7 @@ gh label list -R $R
 - [x] Pagos (N-16, NI-20, NI-21) declarados como extensión en `01`. Falta agregar la pasarela de pagos como interfaz en `02e`.
 - [x] Intervalo del antifraude unificado en `01`: **aleatorio, entre 10 y 30 minutos** (decisión del equipo, 2026-11-29).
 - [x] Secciones "Funcionalidad adicional", "Requisito de calidad asociado" y "Justificación" de `01` puestas en cursiva.
-- [ ] Llenar `02e` (interfaces externas).
+- [x] Llenar `02e` (interfaces externas: `RI-01` a `RI-06`).
 - [ ] Crear los issues de módulos, RF (~30, como historias de usuario con criterios de aceptación) y RNF (característica, enunciado, métrica y umbral). Los necesita la Entrega 2.
 - [ ] Preparar la presentación de la sustentación de la Entrega 2 (máximo 12 diapositivas) y reservar la fecha.
 - [ ] Pasos 3 a 8 de la Entrega 1.
@@ -322,6 +325,7 @@ gh label list -R $R
 
 | Fecha | Cambio |
 |---|---|
+| 2026-12-08 | Wiki (`01`, `02c`, `02d`, `02e`, `04b`): se reemplaza el requisito de calidad asociado del antifraude (< 3 % falsos positivos, descartado por indicación del monitor sobre métricas de IA) por sobrecarga ≤ 300 ms manteniendo < 2 s; se corrigen tildes y `ñ` en cursivas de `01`; se depura `02c` a 8 necesidades de negocio (`N-01`–`N-08`) según BABOK v3; se actualiza y completa `02d` (`NI-01`–`NI-44`) remapeada; se completa `02e` (`RI-01`–`RI-06`); y se alinea `04b` (≤ 300 ms, pasarela de pagos como servicio externo en alcance y desarrollo propio fuera de alcance, encuesta a 1 h) |
 | 2026-12-08 | Se crea `tablero-kanban.md` (Entrega 1 completa, Martes 8 → Viernes 11 dic, 29 tarjetas `K-01`–`K-29` + `K-00a`/`K-00b`) según decisiones del usuario: Draft items en Project #22 + respaldo en `contexto/`, reparto de `plan-entrega-1.md` con T7-3 conjunto, y tarea prioritaria `K-01` para alinear pagos (y encuesta 1 h vs 2 h) en `04b` |
 | 2026-11-29 | Se crea este archivo de contexto a partir del repo, la wiki y el estado de GitHub |
 | 2026-11-29 | Nueva regla de trabajo: el asistente no decide por su cuenta y le pregunta al usuario cada decisión (sección 1) |
