@@ -1,7 +1,7 @@
 # Contexto del proyecto — Entregas 1 y 2 (Grupo 27)
 
 > Archivo de contexto de trabajo. Se actualiza a medida que avanza el proyecto.
-> Última actualización: 2026-12-08.
+> Última actualización: 2026-12-09.
 
 ---
 
@@ -13,8 +13,9 @@
 - El repositorio principal (`.github/`, `docs/`, `scripts/`, `wiki-plantillas/`,
   `README.md`) es **solo de consulta**: no se edita. Excepción: `.gitignore` y `contexto/` sí se
   suben al repo principal, para que el equipo los reciba al clonar.
-- Todo el contexto del proyecto (decisiones, avances, pendientes, notas) se guarda
-  en la carpeta `contexto/`, en Markdown.
+- Todo el contexto del proyecto (decisiones, avances, pendientes, notas y guías visuales de
+  avance) se guarda en la carpeta `contexto/`, principalmente en Markdown (más la guía interactiva
+  autocontenida `guia-interactiva-procertify.html`).
 - `wiki/`, `contexto/Clases/` y `contexto/Clases.zip` están en el `.gitignore` del repo principal.
 - **Lo que se agrega a la wiki va en _cursiva_.** En `01-Extension-Modelo-Verbal`, el texto que no
   está en cursiva es el enunciado original del profesor y no se edita.
@@ -42,11 +43,23 @@ recomendación.
   lugar de decidir sobre la marcha.
 - Las decisiones tomadas se registran en la bitácora (sección 8), para que no se vuelvan a preguntar.
 
+### Regla de sincronización de la guía visual de avance (para todos los agentes)
+
+Los archivos [`guia-interactiva-procertify.html`](guia-interactiva-procertify.html) (tablero interactivo local con árbol de módulos, traductor y fases) y [`guia-procertify.md`](guia-procertify.md) (resumen con árbol Mermaid visible en GitHub web) funcionan como **referencia visual viva del avance del equipo**.
+
+Cada vez que un agente de IA revise el estado real del proyecto o cierre un bloque de trabajo (creación/cierre de issues `[MOD]`/`[RF]`/`[RNF]`/`[RSG]`/`[ACT]`/`[CAR]`/`[MED]`, cambios en páginas de la `wiki/`, creación de Milestones o ejecución de GitHub Actions), **debe actualizar ambos archivos** junto con la bitácora de `contexto-proyecto.md`:
+
+1. En `contexto/guia-interactiva-procertify.html`, actualizar el bloque `// === ESTADO VIVO DEL PROYECTO ===` (`PROJECT_STATE`: fecha, `totalIssues`, `rfDone`, `rnfDone`, `nextRf`, `nextRnf`), el arreglo `TREE_MODS` (estado `done`/`todo`, badges y hojas reales `#NN`) y el estado/resumen de `ACCORDION_DATA`.
+2. En `contexto/guia-procertify.md`, sincronizar el encabezado de fecha/contadores, el árbol Mermaid de la sección 2 y la tabla de progreso por bloque.
+3. Si hubo cambios locales en `contexto/`, **preguntar al usuario antes de hacer `commit` y `push`** (conforme a la regla de acciones hacia afuera).
+
 ### Archivos de esta carpeta
 
 | Archivo | Qué contiene |
 |---|---|
-| `contexto-proyecto.md` | Este archivo: estado del proyecto, convenciones, pendientes |
+| `contexto-proyecto.md` | Este archivo: estado del proyecto, convenciones, pendientes y reglas para agentes |
+| [`guia-interactiva-procertify.html`](guia-interactiva-procertify.html) | Guía visual interactiva del proyecto (modo claro/oscuro, simulador, traductor sin jerga, árbol vivo de `[MOD]`/`[RF]`/`[RNF]` con filtro por integrante y fases). Abrir localmente en el navegador |
+| [`guia-procertify.md`](guia-procertify.md) | Versión Markdown de la guía visual y árbol Mermaid de avance (se renderiza directo en la web de GitHub) |
 | [`guia-instalacion-equipo.md`](guia-instalacion-equipo.md) | Guía para el equipo: instalar Git y `gh`, autenticarse, clonar y anidar el repo y la wiki, flujo diario |
 | [`plan-entrega-1.md`](plan-entrega-1.md) | Reparto del trabajo de la Entrega 1 entre 4 personas, dependencias (serie/paralelo) y reuniones |
 | [`tablero-kanban.md`](tablero-kanban.md) | Tablero Kanban de Entrega 1 (Martes 8 → Viernes 11 dic 2026): 29 tarjetas, encargados, prerrequisitos, ruta crítica y detalle para Draft items del Project #22 |
@@ -325,6 +338,7 @@ gh label list -R $R
 
 | Fecha | Cambio |
 |---|---|
+| 2026-12-09 | `contexto/`: se agregan al repo principal `guia-interactiva-procertify.html` (versión multi-integrante con filtro para los 4, árbol vivo de los 11 módulos y `PROJECT_STATE` estructurado) y `guia-procertify.md` (con árbol Mermaid visible en GitHub); se añade en `contexto-proyecto.md` la regla para que todo agente actualice ambos archivos al revisar o completar avances |
 | 2026-12-08 | GitHub Issues + `contexto/`: `@pdanna632` crea y vincula como sub-issues en Project #22 sus 11 RF consecutivos (`#12 [RF-01]`–`#22 [RF-11]` en `#2 [MOD-01]`, `#10 [MOD-09]`, `#11 [MOD-10]`) y los 12 RNF transversales (`#23 [RNF-01]`–`#34 [RNF-12]` en `#1 [MOD-00]`); se documenta continuar numeración desde `[RF-12]` y `[RNF-13]` |
 | 2026-12-08 | GitHub Issues + `contexto/`: se crean los 10 issues padre de módulos `#2 [MOD-01]` a `#11 [MOD-10]` (incluyendo `#11 [MOD-10] Pagos y comisiones (pasarela externa)` asignado a `@pdanna632`), se vinculan todos al Project #22, y se actualizan `plan-entrega-1.md`, `tablero-kanban.md` y `contexto-proyecto.md` con los 10 módulos y el cambio de RNF antifraude (≤ 300 ms, sin métricas de IA) |
 | 2026-12-08 | Wiki (`01`, `02c`, `02d`, `02e`, `04b`): se reemplaza el requisito de calidad asociado del antifraude (< 3 % falsos positivos, descartado por indicación del monitor sobre métricas de IA) por sobrecarga ≤ 300 ms manteniendo < 2 s; se corrigen tildes y `ñ` en cursivas de `01`; se depura `02c` a 8 necesidades de negocio (`N-01`–`N-08`) según BABOK v3; se actualiza y completa `02d` (`NI-01`–`NI-44`) remapeada; se completa `02e` (`RI-01`–`RI-06`); y se alinea `04b` (≤ 300 ms, pasarela de pagos como servicio externo en alcance y desarrollo propio fuera de alcance, encuesta a 1 h) |
