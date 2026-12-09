@@ -14,7 +14,7 @@
 | 2 Actores y necesidades de negocio | ✅ Hecho (`N-01` a `N-08`) |
 | 2 Necesidades de interesados | ✅ Hecho (`NI-01` a `NI-44`) |
 | 2 Requisitos de interfaz | ✅ Hecho (`RI-01` a `RI-06`) |
-| 2 Módulos, RF y RNF (issues) | 🟡 Creados los 11 módulos (`#1 [MOD-00]` a `#11 [MOD-10]`), los 11 RF de Danna (`#12 [RF-01]` a `#22 [RF-11]`) y los 12 RNF transversales (`#23 [RNF-01]` a `#34 [RNF-12]`) en Project #22; faltan RF/RNF de Juan Pablo, Samuel A. y Samuel G. (**continuar numeración desde `[RF-12]` y `[RNF-13]`**) |
+| 2 Módulos, RF y RNF (issues) | 🟡 Creados los 11 módulos (`#1 [MOD-00]` a `#11 [MOD-10]`), 19 RF (`#12 [RF-01]`–`#22 [RF-11]` de Danna y `#35 [RF-12]`–`#42 [RF-19]` de Samuel G.) y 14 RNF (`#23 [RNF-01]`–`#34 [RNF-12]` transversales de Danna y `#43 [RNF-13]`–`#44 [RNF-14]` de Samuel G. en `MOD-07`), todos vinculados como sub-issues; faltan RF/RNF de Juan Pablo y Samuel A. (**continuar numeración desde `[RF-20]` y `[RNF-15]`**) |
 | 3 a 8 | ⬜ Sin empezar |
 
 ## 2. Los ejercicios de *tailoring*: uno por persona
@@ -72,13 +72,13 @@ Para que cada uno deje evidencia en el historial, estas tareas no las hace solo 
 | `#4 [MOD-03]` Material de estudio | Juan Pablo (`@jangelz-unal`) | Institución educativa |
 | `#5 [MOD-04]` Programación y presentación del examen (temporizador, autoguardado) | Samuel A. (`@saandrader19`) | Candidato |
 | `#6 [MOD-05]` Sistema antifraude (cámara, gestos, bloqueo de pestaña, sobrecarga ≤ 300 ms) | Samuel A. (`@saandrader19`) | Candidato / Administrador |
-| `#7 [MOD-06]` Calificación y resultados (opción múltiple + IA para preguntas abiertas) | Samuel G. (`@sgutierrezbe`) | Candidato / Organismo |
-| `#8 [MOD-07]` Certificados y verificación (QR y código) | Samuel G. (`@sgutierrezbe`) | Empresa externa |
+| `#7 [MOD-06]` Calificación y resultados (opción múltiple + IA para preguntas abiertas) | Samuel G. (`@sgutierrezbe`) — ✅ `#35 [RF-12]` a `#38 [RF-15]` | Candidato / Organismo |
+| `#8 [MOD-07]` Certificados y verificación (QR y código) | Samuel G. (`@sgutierrezbe`) — ✅ `#39 [RF-16]` a `#42 [RF-19]` y `#43 [RNF-13]`–`#44 [RNF-14]` | Empresa externa |
 | `#9 [MOD-08]` Panel de administración y reportes | Juan Pablo (`@jangelz-unal`) | Administrador |
 | `#10 [MOD-09]` Soporte, reportes técnicos y apelaciones | Danna (`@pdanna632`) — ✅ `#16 [RF-05]` a `#19 [RF-08]` | Candidato / Administrador |
 | `#11 [MOD-10]` Pagos y comisiones (pasarela externa) | Danna (`@pdanna632`) — ✅ `#20 [RF-09]` a `#22 [RF-11]` | Candidato / Organismo / Institución |
 
-> **Numeración actual:** ya están ocupados `[RF-01]` a `[RF-11]` (`#12`–`#22`) y `[RNF-01]` a `[RNF-12]` (`#23`–`#34`). Los demás integrantes deben continuar desde **`[RF-12]`** y **`[RNF-13]`** (revisando `gh issue list` antes de crear para no repetir códigos).
+> **Numeración actual:** ya están ocupados `[RF-01]` a `[RF-19]` (`#12`–`#22`, `#35`–`#42`) y `[RNF-01]` a `[RNF-14]` (`#23`–`#34`, `#43`–`#44`). Juan Pablo y Samuel A. deben continuar desde **`[RF-20]`** y **`[RNF-15]`** (revisando `gh issue list` antes de crear para no repetir códigos).
 
 Unos 3–4 RF por módulo dan más de 30. Recordar **EXC-01**: el "Como `<rol>`" de cada historia solo puede
 ser uno de los 5 actores directos.

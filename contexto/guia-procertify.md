@@ -1,6 +1,6 @@
 # Guía visual y mapa de avance — ProCertify (Grupo 27)
 
-> **Estado vivo sincronizado con GitHub · Última actualización:** `2026-12-09` (`34 issues`: `#1`–`#34`, `11 RF` + `12 RNF` creados, siguiente numeración: **`[RF-12]`** y **`[RNF-13]`**).
+> **Estado vivo sincronizado con GitHub · Última actualización:** `2026-12-09` (`44 issues`: `#1`–`#44`, `19 RF` + `14 RNF` creados, siguiente numeración: **`[RF-20]`** y **`[RNF-15]`**).
 > **Versión interactiva local (modo claro/oscuro, simulador, traductor y árbol clicable):** abrir [`guia-interactiva-procertify.html`](guia-interactiva-procertify.html) en cualquier navegador.
 > **Nota para agentes (IA):** este archivo y `guia-interactiva-procertify.html` son la referencia visual de avance del equipo. Al revisar el repo o terminar un bloque de trabajo, actualiza ambos según la regla de [`contexto-proyecto.md`](contexto-proyecto.md).
 
@@ -49,7 +49,7 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-    ROOT["ProCertify · Estado 2026-12-09<br/>11 módulos (#1–#11) · 34 issues totales<br/>Siguiente: [RF-12] y [RNF-13]"]
+    ROOT["ProCertify · Estado 2026-12-09<br/>11 módulos (#1–#11) · 44 issues totales<br/>Siguiente: [RF-20] y [RNF-15]"]
 
     ROOT --> M0["✅ #1 MOD-00 Transversal<br/>Danna · 12 RNF (#23–#34)"]
     ROOT --> M1["✅ #2 MOD-01 Usuarios y 2FA<br/>Danna · RF-01..04 (#12–#15)"]
@@ -57,8 +57,8 @@ flowchart LR
     ROOT --> M3["⬜ #4 MOD-03 Material estudio<br/>Juan Pablo · Faltan ~3 RF + RNF"]
     ROOT --> M4["⬜ #5 MOD-04 Examen<br/>Samuel A. · Faltan ~4–5 RF"]
     ROOT --> M5["⬜ #6 MOD-05 Antifraude<br/>Samuel A. · Faltan ~4 RF + RNF ≤300ms"]
-    ROOT --> M6["⬜ #7 MOD-06 Calificación IA<br/>Samuel G. · Faltan 4 RF"]
-    ROOT --> M7["⬜ #8 MOD-07 Certificados QR<br/>Samuel G. · Faltan 3–4 RF"]
+    ROOT --> M6["✅ #7 MOD-06 Calificación IA<br/>Samuel G. · RF-12..15 (#35–#38)"]
+    ROOT --> M7["✅ #8 MOD-07 Certificados QR<br/>Samuel G. · RF-16..19 + RNF-13..14 (#39–#44)"]
     ROOT --> M8["⬜ #9 MOD-08 Panel Admin<br/>Juan Pablo · Faltan ~4 RF"]
     ROOT --> M9["✅ #10 MOD-09 Soporte y apelaciones<br/>Danna · RF-05..08 (#16–#19)"]
     ROOT --> M10["✅ #11 MOD-10 Pagos externos<br/>Danna · RF-09..11 (#20–#22)"]
@@ -70,7 +70,7 @@ flowchart LR
 |---|---|---|---|
 | **Paso 1 · Modelo verbal** | ✅ Hecho | `01-Extension-Modelo-Verbal` (actualizado a `≤ 300 ms`) | — |
 | **Paso 2 · Wiki (`02b`–`02e`)** | ✅ Hecho | Actores (`02b`), `N-01`–`N-08` (`02c`), `NI-01`–`NI-44` (`02d`), `RI-01`–`RI-06` (`02e`) | — |
-| **Paso 2 · Issues (`[MOD]`/`[RF]`/`[RNF]`)** | 🟡 En curso | 11 módulos (`#1`–`#11`), 11 RF de Danna (`#12`–`#22`), 12 RNF transversales (`#23`–`#34`) | RF/RNF de Juan Pablo, Samuel A. y Samuel G. (desde `[RF-12]` / `[RNF-13]`) |
+| **Paso 2 · Issues (`[MOD]`/`[RF]`/`[RNF]`)** | 🟡 En curso | 11 módulos (`#1`–`#11`), 19 RF (`#12`–`#22` Danna, `#35`–`#42` Samuel G.), 14 RNF (`#23`–`#34` Danna, `#43`–`#44` Samuel G.) | RF/RNF de Juan Pablo y Samuel A. (desde `[RF-20]` / `[RNF-15]`) + confirmar `#35`–`#44` en Project #22 |
 | **Paso 3 · Mapa de procesos** | ⬜ Pendiente | Plantilla `03a` y workflows sin correr | Caracterizar `03a` + diagrama + correr Actions (`docs/mapa-procesos.md`) |
 | **Paso 4 · Alcance, EDT y ciclo de vida** | 🟡 Parcial | `04b` alineada (pagos externos, `≤ 300 ms`, encuesta 1 h) | Diagrama EDT en `04b` + `04c-Modelo-Ciclo-Vida` con diagrama |
 | **Paso 5 · Gestión de riesgos** | ⬜ Pendiente | Plantilla `05a`, 0 issues `[RSG]` | Tailoring T5 (citas 12207/CMMI) + issues `[RSG-XX]` |
@@ -87,7 +87,7 @@ flowchart LR
 | **Danna Perez** | `@pdanna632` | `MOD-00`, `MOD-01`, `MOD-09`, `MOD-10` ✅ | T7-1 (`07c`) | `02b`–`02e` ✅ · `07a` · Contrato (`08b`) | `@saandrader19` |
 | **Samuel Andrade** | `@saandrader19` | `MOD-04`, `MOD-05` | T5 (`05a`) · coord. T7-3 | `03a` + Actions · `04c` · Riesgos (`[RSG]`) | `@jangelz-unal` |
 | **Juan Pablo Angel** | `@jangelz-unal` | `MOD-02`, `MOD-03`, `MOD-08` | T6 (`06a`) | `04b` + EDT · FPA/Poker · PMP (`08a`) | `@sgutierrezbe` |
-| **Samuel Gutierrez** | `@sgutierrezbe` | `MOD-06`, `MOD-07` | T7-2 (`07d`) | Milestones, PERT/CPM, Roadmap · Curva S (`06b`) · `Home`/`_Sidebar` | `@pdanna632` |
+| **Samuel Gutierrez** | `@sgutierrezbe` | `MOD-06`, `MOD-07` ✅ | T7-2 (`07d`) | Milestones, PERT/CPM, Roadmap · Curva S (`06b`) · `Home`/`_Sidebar` | `@pdanna632` |
 
 ---
 

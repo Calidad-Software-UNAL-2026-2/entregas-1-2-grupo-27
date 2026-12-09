@@ -2150,11 +2150,11 @@
     // =========================================================================
     const PROJECT_STATE = {
       updatedAt: '2026-12-09',
-      totalIssues: 34,
-      rfDone: 11,
-      rnfDone: 12,
-      nextRf: '[RF-12]',
-      nextRnf: '[RNF-13]'
+      totalIssues: 44,
+      rfDone: 19,
+      rnfDone: 14,
+      nextRf: '[RF-20]',
+      nextRnf: '[RNF-15]'
     };
 
     const TEAM = [
@@ -2611,14 +2611,14 @@
           id: 'e1-1', bg: 'var(--e1-1)', ink: 'var(--e1-1-ink)', light: false,
           members: ['danna', 'sama', 'juanp', 'samg'],
           sliver: 'Requisitos', title: 'Enunciado y Requisitos', weight: '15 % (Pasos 1–2)', status: 'En curso',
-          summary: 'Ya existen 01, 02b–02e, los 11 módulos (#1–#11), los 11 RF de Danna y los 12 RNF transversales. Faltan los RF de Juan Pablo, Samuel A. y Samuel G.',
-          trap: 'Trampa: repetir códigos (seguir desde [RF-12] y [RNF-13]) o meter métricas de calidad de IA.',
-          bullets: ['Danna cerró MOD-00, MOD-01, MOD-09 y MOD-10 (#12–#34)', '02e (RI-01..RI-06) y 04b ya alineados (≤ 300 ms y pagos)', 'Faltan RF de MOD-02/03/08, MOD-04/05 y MOD-06/07'],
+          summary: 'Ya existen 01, 02b–02e, los 11 módulos (#1–#11), 19 RF (Danna y Samuel G.) y 14 RNF. Faltan los RF/RNF de Juan Pablo y Samuel A.',
+          trap: 'Trampa: repetir códigos (seguir desde [RF-20] y [RNF-15]) o meter métricas de calidad de IA.',
+          bullets: ['Danna cerró MOD-00, MOD-01, MOD-09 y MOD-10 (#12–#34)', 'Samuel G. cerró MOD-06 y MOD-07 (#35–#44: RF-12..19 y RNF-13..14)', 'Faltan RF/RNF de Juan Pablo (MOD-02/03/08) y Samuel A. (MOD-04/05)'],
           memberNotes: {
             danna: 'Danna: 02b–02e, 11 módulos, RF-01..11 y RNF-01..12 completados',
             sama: 'Samuel A.: crear RF/RNF de #5 [MOD-04] y #6 [MOD-05] (≤ 300 ms)',
             juanp: 'Juan Pablo: crear RF/RNF de #3 [MOD-02], #4 [MOD-03] y #9 [MOD-08]',
-            samg: 'Samuel G.: crear RF/RNF de #7 [MOD-06] y #8 [MOD-07]'
+            samg: 'Samuel G.: #7 [MOD-06] y #8 [MOD-07] completados (#35–#44)'
           }
         },
         {
@@ -3119,23 +3119,25 @@
         ]
       },
       {
-        id: 'mod-06', issue: '#7', code: '[MOD-06] Calificación y resultados', owner: 'Samuel G. (@sgutierrezbe)', ownerKey: 'samg', state: 'todo',
-        badge: 'Faltan 4 RF',
+        id: 'mod-06', issue: '#7', code: '[MOD-06] Calificación y resultados', owner: 'Samuel G. (@sgutierrezbe)', ownerKey: 'samg', state: 'done',
+        badge: '4 RF hechos',
         leaves: [
-          { status: 'proposed', title: 'Propuesto · Calificación opción múltiple y nota final', sub: 'Incluye nota 0 si hubo 3 alertas antifraude' },
-          { status: 'proposed', title: 'Propuesto · Evaluación respuestas abiertas vía IA', sub: 'API RI-01, umbral > 70 % compatibilidad' },
-          { status: 'proposed', title: 'Propuesto · Consulta y aviso de resultados (Candidato)', sub: 'Detalle para apelar + correo RI-05' },
-          { status: 'proposed', title: 'Propuesto · Consulta de resultados (Organismo)', sub: 'Solo exámenes propios (NI-36)' }
+          { status: 'done', title: '#35 [RF-12] Calificación opción múltiple y nota final', sub: 'Incluye nota 0 si hubo 3 alertas antifraude · creado' },
+          { status: 'done', title: '#36 [RF-13] Evaluación respuestas abiertas vía IA', sub: 'API RI-01, umbral > 70 % compatibilidad · creado' },
+          { status: 'done', title: '#37 [RF-14] Consulta y aviso de resultados (Candidato)', sub: 'Detalle para apelar + correo RI-05 · creado' },
+          { status: 'done', title: '#38 [RF-15] Consulta de resultados (Organismo)', sub: 'Solo exámenes propios (NI-36) · creado' }
         ]
       },
       {
-        id: 'mod-07', issue: '#8', code: '[MOD-07] Certificados y verificación QR', owner: 'Samuel G. (@sgutierrezbe)', ownerKey: 'samg', state: 'todo',
-        badge: 'Faltan 3–4 RF',
+        id: 'mod-07', issue: '#8', code: '[MOD-07] Certificados y verificación QR', owner: 'Samuel G. (@sgutierrezbe)', ownerKey: 'samg', state: 'done',
+        badge: '4 RF + 2 RNF hechos',
         leaves: [
-          { status: 'proposed', title: 'Propuesto · Emisión automática de certificado QR', sub: 'Código alfanumérico único + vigencia + RI-05' },
-          { status: 'proposed', title: 'Propuesto · Consulta, descarga y compartición', sub: 'Candidato comparte con empleadores (NI-32)' },
-          { status: 'proposed', title: 'Propuesto · Verificación por empresa externa', sub: 'QR/código muestra nombre, curso, fecha y vigencia' },
-          { status: 'proposed', title: 'Propuesto · Vigencia y actualización tras apelación', sub: 'Marca vencido o actualiza tras [MOD-09]' }
+          { status: 'done', title: '#39 [RF-16] Emisión automática de certificado QR', sub: 'Código alfanumérico único + vigencia + RI-05 · creado' },
+          { status: 'done', title: '#40 [RF-17] Consulta, descarga y compartición', sub: 'Candidato comparte con empleadores (NI-32) · creado' },
+          { status: 'done', title: '#41 [RF-18] Verificación por empresa externa', sub: 'QR/código muestra nombre, curso, fecha y vigencia · creado' },
+          { status: 'done', title: '#42 [RF-19] Vigencia y actualización tras apelación', sub: 'Marca vencido o actualiza tras [MOD-09] · creado' },
+          { status: 'done', title: '#43 [RNF-13] Verificación empresarial ≤ 3 clics', sub: 'Usabilidad (04b §1) · creado' },
+          { status: 'done', title: '#44 [RNF-14] Unicidad e integridad de códigos QR', sub: 'Seguridad: 0 colisiones · creado' }
         ]
       },
       {
