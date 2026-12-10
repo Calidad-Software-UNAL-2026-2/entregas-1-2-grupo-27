@@ -1,6 +1,6 @@
 # Guía visual y mapa de avance — ProCertify (Grupo 27)
 
-> **Estado vivo sincronizado con GitHub · Última actualización:** `2026-12-10` (`70 issues`: `#1`–`#70`, `36 RF` + `18 RNF` + `5 RSG` creados, siguiente numeración: **`[RF-37]`** y **`[RNF-19]`**). Tablero de tareas: [Project #27](https://github.com/orgs/Calidad-Software-UNAL-2026-2/projects/27).
+> **Estado vivo sincronizado con GitHub · Última actualización:** `2026-12-10` (`74 issues`: `#1`–`#74`, `36 RF` + `18 RNF` + `9 RSG` creados, siguiente numeración: **`[RF-37]`** y **`[RNF-19]`**). Tablero de tareas: [Project #27](https://github.com/orgs/Calidad-Software-UNAL-2026-2/projects/27).
 > **Versión interactiva local (modo claro/oscuro, simulador, traductor y árbol clicable):** abrir [`guia-interactiva-procertify.html`](guia-interactiva-procertify.html) en cualquier navegador.
 > **Nota para agentes (IA):** este archivo y `guia-interactiva-procertify.html` son la referencia visual de avance del equipo. Al revisar el repo o terminar un bloque de trabajo, actualiza ambos según la regla de [`contexto-proyecto.md`](contexto-proyecto.md).
 
@@ -73,7 +73,7 @@ flowchart LR
 | **Paso 2 · Issues (`[MOD]`/`[RF]`/`[RNF]`)** | ✅ Hecho | 11 módulos (`#1`–`#11`), 36 RF y 18 RNF: Danna `#12`–`#34`, Samuel G. `#35`–`#44`, Juan Pablo `#45`–`#54`, Samuel A. `#55`–`#65` (meta ≥ 30 RF cumplida) | Aprobar la línea base (Reunión 2) |
 | **Paso 3 · Mapa de procesos** | ✅ Hecho | `03a`: 15 procesos 12207 (4 estratégicos, 7 clave, 4 de apoyo) + diagrama; workflow de flujo único ejecutado → `docs/mapa-procesos.md` | Revisión cruzada (Danna) |
 | **Paso 4 · Alcance, EDT y ciclo de vida** | 🟡 Parcial | `04b` alineada (pagos externos, `≤ 300 ms`, encuesta 1 h); `04c`: ciclo **incremental** (beta mes 3: MOD-01, 02, 04–08; final mes 6: MOD-03, 09, 10) + diagrama | Diagrama EDT en `04b` (según los incrementos de `04c`) |
-| **Paso 5 · Gestión de riesgos** | 🟡 En curso | `05a`: tailoring T5 (12207 6.3.4, CMMI GG 2 y RSKM, escala del formulario); 5 de 17 `[RSG]` (`#66`–`#70`) | 12 `[RSG]` de Danna, Juan Pablo y Samuel G. (tarjetas `K-18a/b/c`) + narrativa de `05a` |
+| **Paso 5 · Gestión de riesgos** | 🟡 En curso | `05a`: tailoring T5 (12207 6.3.4, CMMI GG 2 y RSKM, escala del formulario); 9 de 17 `[RSG]` (`#66`–`#70` Samuel A., `#71`–`#74` Danna) | 8 `[RSG]` de Juan Pablo y Samuel G. (tarjetas `K-18b/c`) + narrativa de `05a` |
 | **Paso 6 · Estimación, PERT y Curva S** | ⬜ Pendiente | Plantillas `06a` y `06b`, 0 Milestones, 0 `[ACT]` | Tailoring T6 + FPA/Poker + Milestones/PERT/Roadmap + `06b` Curva S |
 | **Paso 7 · Aplicación normativa** | ⬜ Pendiente | Plantilla `07a` y molde `07b` | Tablas `07a` (Pareto) + `07c`, `07d`, `07e` con citas textuales |
 | **Paso 8 · PMP, Contrato y Revisión** | ⬜ Pendiente | Plantillas `08a` y `08b` | `08a-PMP` (ISO 16326 con brechas), `08b-Contrato`, revisión cruzada, `Home.md` |
