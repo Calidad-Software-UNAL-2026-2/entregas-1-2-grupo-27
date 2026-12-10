@@ -1996,8 +1996,8 @@
         </div>
 
         <div class="tree-root reveal">
-          <span class="tree-root-title" id="tree-root-title">ProCertify · 34 issues en GitHub</span>
-          <span class="tree-root-sub" id="tree-root-sub">Actualizado 2026-12-09 · Toca cualquier rama para desplegar sus hojas</span>
+          <span class="tree-root-title" id="tree-root-title">ProCertify · 70 issues en GitHub</span>
+          <span class="tree-root-sub" id="tree-root-sub">Actualizado 2026-12-10 · Toca cualquier rama para desplegar sus hojas</span>
         </div>
 
         <div class="tree-trunk" id="tree-trunk"></div>
@@ -2149,12 +2149,12 @@
     // Regla documentada en contexto/contexto-proyecto.md
     // =========================================================================
     const PROJECT_STATE = {
-      updatedAt: '2026-12-09',
-      totalIssues: 44,
-      rfDone: 19,
-      rnfDone: 14,
-      nextRf: '[RF-20]',
-      nextRnf: '[RNF-15]'
+      updatedAt: '2026-12-10',
+      totalIssues: 70,
+      rfDone: 36,
+      rnfDone: 18,
+      nextRf: '[RF-37]',
+      nextRnf: '[RNF-19]'
     };
 
     const TEAM = [
@@ -2610,38 +2610,38 @@
         {
           id: 'e1-1', bg: 'var(--e1-1)', ink: 'var(--e1-1-ink)', light: false,
           members: ['danna', 'sama', 'juanp', 'samg'],
-          sliver: 'Requisitos', title: 'Enunciado y Requisitos', weight: '15 % (Pasos 1–2)', status: 'En curso',
-          summary: 'Ya existen 01, 02b–02e, los 11 módulos (#1–#11), 19 RF (Danna y Samuel G.) y 14 RNF. Faltan los RF/RNF de Juan Pablo y Samuel A.',
-          trap: 'Trampa: repetir códigos (seguir desde [RF-20] y [RNF-15]) o meter métricas de calidad de IA.',
-          bullets: ['Danna cerró MOD-00, MOD-01, MOD-09 y MOD-10 (#12–#34)', 'Samuel G. cerró MOD-06 y MOD-07 (#35–#44: RF-12..19 y RNF-13..14)', 'Faltan RF/RNF de Juan Pablo (MOD-02/03/08) y Samuel A. (MOD-04/05)'],
+          sliver: 'Requisitos', title: 'Enunciado y Requisitos', weight: '15 % (Pasos 1–2)', status: 'Hecho',
+          summary: 'Ya existen 01, 02b–02e, los 11 módulos (#1–#11), 36 RF y 18 RNF (meta ≥ 30 RF cumplida). Siguiente numeración: [RF-37] y [RNF-19].',
+          trap: 'Trampa: repetir códigos (seguir desde [RF-37] y [RNF-19]) o meter métricas de calidad de IA.',
+          bullets: ['Danna cerró MOD-00, MOD-01, MOD-09 y MOD-10 (#12–#34)', 'Samuel G. cerró MOD-06 y MOD-07 (#35–#44)', 'Juan Pablo cerró MOD-02, MOD-03 y MOD-08 (#45–#54); Samuel A. cerró MOD-04 y MOD-05 (#55–#65)'],
           memberNotes: {
             danna: 'Danna: 02b–02e, 11 módulos, RF-01..11 y RNF-01..12 completados',
-            sama: 'Samuel A.: crear RF/RNF de #5 [MOD-04] y #6 [MOD-05] (≤ 300 ms)',
-            juanp: 'Juan Pablo: crear RF/RNF de #3 [MOD-02], #4 [MOD-03] y #9 [MOD-08]',
+            sama: 'Samuel A.: #5 [MOD-04] y #6 [MOD-05] completados (#55–#65: RF-29..36 y RNF-16..18)',
+            juanp: 'Juan Pablo: #3 [MOD-02], #4 [MOD-03] y #9 [MOD-08] completados (#45–#54)',
             samg: 'Samuel G.: #7 [MOD-06] y #8 [MOD-07] completados (#35–#44)'
           }
         },
         {
           id: 'e1-2', bg: 'var(--e1-2)', ink: 'var(--e1-2-ink)', light: false,
           members: ['sama', 'juanp'],
-          sliver: 'Procesos y Alcance', title: 'Mapa, Alcance y EDT', weight: '16 % (Pasos 3–4)', status: 'Parcial',
+          sliver: 'Procesos y Alcance', title: 'Mapa, Alcance y EDT', weight: '16 % (Pasos 3–4)', status: 'Casi listo',
           summary: 'Definimos qué entra y qué no, el árbol de entregables (EDT), el ciclo de vida y el mapa ISO 12207 ejecutado en GitHub Actions.',
           trap: 'Trampa: olvidar correr manualmente GitHub Actions para generar docs/mapa-procesos.md.',
-          bullets: ['04b ya alineada; falta imagen EDT', '03a caracteriza procesos estratégicos, apoyo y clave', '04c justifica el ciclo de vida con diagrama'],
+          bullets: ['04b ya alineada; falta imagen EDT', '03a hecho: 15 procesos 12207 + diagrama; Actions ejecutado (docs/mapa-procesos.md)', '04c hecho: ciclo incremental (beta mes 3, final mes 6) + diagrama'],
           memberNotes: {
-            sama: 'Samuel A.: 03a + diagrama, 04c + diagrama y GitHub Actions',
+            sama: 'Samuel A.: 03a, 04c y GitHub Actions completados',
             juanp: 'Juan Pablo: 04b (alcance alineado) + elaborar imagen EDT/WBS'
           }
         },
         {
           id: 'e1-3', bg: 'var(--e1-3)', ink: 'var(--e1-3-ink)', light: false,
           members: ['sama', 'juanp', 'samg'],
-          sliver: 'Riesgos y Plan', title: 'Riesgos, PERT y Curva S', weight: '27 % (Pasos 5–6)', status: 'Pendiente',
+          sliver: 'Riesgos y Plan', title: 'Riesgos, PERT y Curva S', weight: '27 % (Pasos 5–6)', status: 'En curso',
           summary: 'Registramos riesgos reales de ProCertify, estimamos esfuerzo con FPA + Planning Poker, armamos PERT/CPM en Roadmap y cerramos presupuesto.',
           trap: 'Trampa: omitir citas textuales de 12207/CMMI en 05a/06a u olvidar fechas Start/Target en Roadmap.',
-          bullets: ['Issues [RSG-XX] con probabilidad × impacto y plan', 'Milestones + [ACT-XX] con ruta crítica en semanas', 'Reservas de contingencia/gestión + Curva S en 06b'],
+          bullets: ['05a: tailoring T5 hecho; 5 de 17 [RSG] creados (#66–#70), faltan K-18a/b/c', 'Milestones + [ACT-XX] con ruta crítica en semanas (0 creados)', 'Reservas de contingencia/gestión + Curva S en 06b'],
           memberNotes: {
-            sama: 'Samuel A.: Tailoring T5 (05a) y consolidar Registro de Riesgos [RSG-XX]',
+            sama: 'Samuel A.: T5 (05a) hecho; RSG-01, 02, 06, 08, 12 creados; falta la narrativa de 05a',
             juanp: 'Juan Pablo: Tailoring T6 (06a), FPA en Excel y facilitar Planning Poker',
             samg: 'Samuel G.: Milestones, PERT/CPM, [ACT-XX] en Roadmap y Curva S (06b)'
           }
@@ -3078,44 +3078,44 @@
         ]
       },
       {
-        id: 'mod-02', issue: '#3', code: '[MOD-02] Certificaciones y exámenes', owner: 'Juan Pablo (@jangelz-unal)', ownerKey: 'juanp', state: 'todo',
-        badge: 'Faltan ~3–4 RF',
+        id: 'mod-02', issue: '#3', code: '[MOD-02] Certificaciones y exámenes', owner: 'Juan Pablo (@jangelz-unal)', ownerKey: 'juanp', state: 'done',
+        badge: '3 RF hechos',
         leaves: [
-          { status: 'todo', title: 'Falta · Publicar/editar/borrar certificaciones', sub: 'Organismo de certificación (NI-10)' },
-          { status: 'todo', title: 'Falta · Preguntas múltiples/abiertas + respuesta IA', sub: 'Cargar respuestas base (NI-23, NI-24)' },
-          { status: 'todo', title: 'Falta · Banco aleatorio de preguntas', sub: 'Evitar exámenes repetidos (NI-25)' },
-          { status: 'todo', title: 'Falta · Definir vigencia y nuevos formatos', sub: 'NI-34, NI-35' }
+          { status: 'done', title: '#45 [RF-20] Creación y gestión de certificaciones', sub: 'Organismo de certificación (NI-10)' },
+          { status: 'done', title: '#46 [RF-21] Banco de preguntas y selección aleatoria', sub: 'Exámenes distintos por intento (NI-25)' },
+          { status: 'done', title: '#47 [RF-22] Vigencia de certificaciones', sub: 'Configuración y control de vigencia' }
         ]
       },
       {
-        id: 'mod-03', issue: '#4', code: '[MOD-03] Material de estudio', owner: 'Juan Pablo (@jangelz-unal)', ownerKey: 'juanp', state: 'todo',
-        badge: 'Faltan ~3 RF + RNF',
+        id: 'mod-03', issue: '#4', code: '[MOD-03] Material de estudio', owner: 'Juan Pablo (@jangelz-unal)', ownerKey: 'juanp', state: 'done',
+        badge: '2 RF + 1 RNF hechos',
         leaves: [
-          { status: 'todo', title: 'Falta · Subir, editar y eliminar material', sub: 'Institución educativa: PDF, MP4, JPG (NI-13, NI-38)' },
-          { status: 'todo', title: 'Falta · Asociar material a certificación', sub: 'Catálogo ligado a cada examen (NI-37)' },
-          { status: 'todo', title: 'Falta · Acceso de candidatos al material', sub: 'Preparación previa (NI-03)' },
-          { status: 'todo', title: 'Falta · [RNF] Peso máximo < 100 MB', sub: 'Restricción operativa por archivo' }
+          { status: 'done', title: '#48 [RF-23] Carga y publicación de material', sub: 'Institución educativa' },
+          { status: 'done', title: '#49 [RF-24] Gestión y acceso al material', sub: 'Actualización y control de acceso' },
+          { status: 'done', title: '#50 [RNF-15] Archivos < 100 MB', sub: 'Rechazo en < 2 s si se supera' }
         ]
       },
       {
-        id: 'mod-04', issue: '#5', code: '[MOD-04] Programación y examen', owner: 'Samuel A. (@saandrader19)', ownerKey: 'sama', state: 'todo',
-        badge: 'Faltan ~4–5 RF',
+        id: 'mod-04', issue: '#5', code: '[MOD-04] Programación y examen', owner: 'Samuel A. (@saandrader19)', ownerKey: 'sama', state: 'done',
+        badge: '4 RF + 1 RNF hechos',
         leaves: [
-          { status: 'todo', title: 'Falta · Explorar catálogo y programar fecha', sub: 'Candidato (NI-02)' },
-          { status: 'todo', title: 'Falta · Examen adaptativo + temporizador', sub: 'Opción múltiple y abiertas (NI-04, NI-27)' },
-          { status: 'todo', title: 'Falta · Autoguardado cada 5 segundos', sub: 'Respaldo ante fallas (NI-09)' },
-          { status: 'todo', title: 'Falta · Cierre y envío automático', sub: 'Por tiempo, botón terminar o caída de red (NI-28)' }
+          { status: 'done', title: '#55 [RF-29] Programación de la fecha del examen', sub: 'Candidato (NI-02, RI-05)' },
+          { status: 'done', title: '#56 [RF-30] Examen adaptativo (opción múltiple y abiertas)', sub: 'Dificultad sube/baja según opción múltiple' },
+          { status: 'done', title: '#57 [RF-31] Autoguardado cada 5 s', sub: 'Respaldo ante fallas (NI-09)' },
+          { status: 'done', title: '#58 [RF-32] Temporizador, finalización y cierre automático', sub: 'Tiempo, botón o caída de red (NI-27, NI-28)' },
+          { status: 'done', title: '#65 [RNF-18] Pérdida máxima ≤ 5 s', sub: 'Fiabilidad ante desconexión' }
         ]
       },
       {
-        id: 'mod-05', issue: '#6', code: '[MOD-05] Sistema antifraude', owner: 'Samuel A. (@saandrader19)', ownerKey: 'sama', state: 'todo',
-        badge: 'Faltan ~4 RF + RNF',
+        id: 'mod-05', issue: '#6', code: '[MOD-05] Sistema antifraude', owner: 'Samuel A. (@saandrader19)', ownerKey: 'sama', state: 'done',
+        badge: '4 RF + 2 RNF hechos',
         leaves: [
-          { status: 'todo', title: 'Falta · Aviso y consentimiento de monitoreo', sub: 'Autorizar cámara y reglas (NI-29)' },
-          { status: 'todo', title: 'Falta · Bloqueo de pestaña y monitoreo cámara', sub: 'Integración RI-02 y RI-06' },
-          { status: 'todo', title: 'Falta · Gestos físicos aleatorios (10–30 min)', sub: 'Alzar manos, saludar, aplaudir + texto WCAG' },
-          { status: 'todo', title: 'Falta · 3 alertas → cierre con nota 0', sub: 'Registros confidenciales (NI-30)' },
-          { status: 'todo', title: 'Falta · [RNF] Sobrecarga antifraude ≤ 300 ms', sub: 'Manteniendo carga < 2 s (sin métricas de IA)' }
+          { status: 'done', title: '#59 [RF-33] Aviso, consentimiento y cámara', sub: 'NI-29, RI-06' },
+          { status: 'done', title: '#60 [RF-34] Bloqueo de pestaña o ventana', sub: 'Detección y registro de salidas' },
+          { status: 'done', title: '#61 [RF-35] Reconocimiento facial y gestos 10–30 min', sub: 'Agente externo RI-02 + texto en pantalla' },
+          { status: 'done', title: '#62 [RF-36] Nota 0 al tercer evento fraudulento', sub: 'Apelable (RF-06)' },
+          { status: 'done', title: '#63 [RNF-16] Sobrecarga antifraude ≤ 300 ms', sub: 'Total < 2 s (sin métricas de IA)' },
+          { status: 'done', title: '#64 [RNF-17] Confidencialidad de registros', sub: 'Solo admins de apelaciones (NI-30)' }
         ]
       },
       {
@@ -3141,13 +3141,13 @@
         ]
       },
       {
-        id: 'mod-08', issue: '#9', code: '[MOD-08] Panel administración y reportes', owner: 'Juan Pablo (@jangelz-unal)', ownerKey: 'juanp', state: 'todo',
-        badge: 'Faltan ~4 RF',
+        id: 'mod-08', issue: '#9', code: '[MOD-08] Panel administración y reportes', owner: 'Juan Pablo (@jangelz-unal)', ownerKey: 'juanp', state: 'done',
+        badge: '4 RF hechos',
         leaves: [
-          { status: 'todo', title: 'Falta · Validar organismos e instituciones', sub: 'Aprobación antes de publicar (NI-42)' },
-          { status: 'todo', title: 'Falta · Gestionar cuentas y permisos', sub: 'Control de roles (NI-41)' },
-          { status: 'todo', title: 'Falta · Moderar y retirar contenido ilícito', sub: 'Exámenes o material (NI-14, NI-39)' },
-          { status: 'todo', title: 'Falta · Analítica, informes y disponibilidad', sub: 'Métricas de uso y fallas (NI-16, NI-40, NI-43)' }
+          { status: 'done', title: '#51 [RF-25] Validación de organismos e instituciones', sub: 'Antes de publicar (NI-42)' },
+          { status: 'done', title: '#52 [RF-26] Moderación de contenido', sub: 'Retiro de contenido ilícito' },
+          { status: 'done', title: '#53 [RF-27] Gestión de usuarios, roles y cuentas', sub: 'Control de permisos (NI-41)' },
+          { status: 'done', title: '#54 [RF-28] Reportes y analítica', sub: 'Uso, certificaciones y disponibilidad' }
         ]
       },
       {
