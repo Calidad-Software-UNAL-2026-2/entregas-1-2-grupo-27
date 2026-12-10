@@ -1,7 +1,7 @@
 # Contexto del proyecto — Entregas 1 y 2 (Grupo 27)
 
 > Archivo de contexto de trabajo. Se actualiza a medida que avanza el proyecto.
-> Última actualización: 2026-12-09.
+> Última actualización: 2026-12-10.
 
 ---
 
@@ -53,6 +53,13 @@ Cada vez que un agente de IA revise el estado real del proyecto o cierre un bloq
 2. En `contexto/guia-procertify.md`, sincronizar el encabezado de fecha/contadores, el árbol Mermaid de la sección 2 y la tabla de progreso por bloque.
 3. Si hubo cambios locales en `contexto/`, **preguntar al usuario antes de hacer `commit` y `push`** (conforme a la regla de acciones hacia afuera).
 
+### Regla del tablero de tareas (para todos los agentes)
+
+El estado de las tareas vive **solo** en el GitHub Project #27,
+[*Kanban Equipo — grupo-27*](https://github.com/orgs/Calidad-Software-UNAL-2026-2/projects/27):
+consúltalo y actualízalo con `gh` (`gh project item-list 27 --owner Calidad-Software-UNAL-2026-2`,
+`gh project item-edit`) y **no lo copies a Markdown**. Requiere `gh auth refresh -s project`.
+
 ### Archivos de esta carpeta
 
 | Archivo | Qué contiene |
@@ -62,7 +69,7 @@ Cada vez que un agente de IA revise el estado real del proyecto o cierre un bloq
 | [`guia-procertify.md`](guia-procertify.md) | Versión Markdown de la guía visual y árbol Mermaid de avance (se renderiza directo en la web de GitHub) |
 | [`guia-instalacion-equipo.md`](guia-instalacion-equipo.md) | Guía para el equipo: instalar Git y `gh`, autenticarse, clonar y anidar el repo y la wiki, flujo diario |
 | [`plan-entrega-1.md`](plan-entrega-1.md) | Reparto del trabajo de la Entrega 1 entre 4 personas, dependencias (serie/paralelo) y reuniones |
-| [`tablero-kanban.md`](tablero-kanban.md) | Tablero Kanban de Entrega 1 (Martes 8 → Viernes 11 dic 2026): 29 tarjetas, encargados, prerrequisitos, ruta crítica y detalle para Draft items del Project #22 |
+| [Project #27 *Kanban Equipo — grupo-27*](https://github.com/orgs/Calidad-Software-UNAL-2026-2/projects/27) | Tablero de tareas del equipo (fuera de esta carpeta, en GitHub): tarjetas `K-00a`, `K-00b`, `K-01`–`K-29` con estado, prioridad, encargados y prerrequisitos. Ver la regla del tablero arriba |
 | [`excepciones.md`](excepciones.md) | Indicaciones del profesor que **prevalecen** sobre la rúbrica, las plantillas y las normas. Revisar antes de trabajar cada paso |
 | [`indice-material-curso.md`](indice-material-curso.md) | Índice de clases y rúbricas: qué trae cada una y a qué paso aplica |
 | [`Rubricas/RubricaEntrega1.md`](Rubricas/RubricaEntrega1.md), [`Rubricas/RubricaEntrega2.md`](Rubricas/RubricaEntrega2.md) | Rúbricas transcritas a Markdown (junto a los PDF originales) |
@@ -338,6 +345,13 @@ gh label list -R $R
 
 | Fecha | Cambio |
 |---|---|
+| 2026-12-10 | Registro de riesgos (`K-18`): el usuario aprueba 17 riesgos propuestos (15 amenazas + 2 oportunidades `[RSG-16]`, `[RSG-17]`), numerados por nivel (altos 01–07, medios 08–15). Cada integrante crea los suyos desde su cuenta (evidencia §1.4). `@saandrader19` crea #66 `[RSG-01]`, #67 `[RSG-02]`, #68 `[RSG-06]`, #69 `[RSG-08]` y #70 `[RSG-12]` (label `riesgo`, Project #22, Assignee propio; nivel P × I en el plan de acción). Los textos listos de los demás quedan en las tarjetas `K-18a` (Danna: 09, 11, 13, 15), `K-18b` (Juan Pablo: 03, 04, 14, 17) y `K-18c` (Samuel G.: 05, 07, 10, 16) del Project #27. `K-18` en *En progreso*; la narrativa de `05a` (sección 3) se escribe cuando estén los 17 |
+| 2026-12-10 | Wiki `05a` (`K-08`, parte T5, commit `8c00f4c`): tailoring de 12207 6.3.4 (texto de la norma aportado por el usuario; citas en traducción al español, como `04a`), CMMI GG 2 (GP 2.2, 2.3, 2.4, 2.6, 2.7, 2.8) y RSKM (SG 1–3; SP 3.2 no aplica). Decisiones del usuario: se aplican a), b) y c) completas (b)3) parcial); d)2) no aplica (ejecución); e) parcial (plan de monitoreo); se **incluyen 1–2 oportunidades** (como O1 del ejemplo de clase; en el issue, «Aceptar» + plan Explotar/Mejorar/Compartir); escala de **3 niveles del formulario *Riesgo*** (obligatorio por rúbrica) en lugar de la de 1 a 5 de clase: nivel P × I de 1 a 9, bajo 1–2, medio 3–4 (revisión cada 15 días), alto 6–9 (revisión semanal). La sección 3 (narrativa) queda para `K-18`. `K-08` en *En progreso* con nota: falta la parte T6 (`06a`) de `@jangelz-unal` |
+| 2026-12-10 | Repo principal (`K-14`, con autorización explícita del usuario para editar `.github/`): `mapa-procesos-flujo-unico.yml` reescrito con los 7 procesos clave de `03a` en cadena (6.4.2 → 6.4.4 → 6.4.5 → 6.4.7 → 6.4.8 → 6.4.9 → 6.4.11), commit `d8fc509`. Ejecutado a mano desde Actions (run `48486753824`, 7/7 jobs `success`); el workflow generó `docs/mapa-procesos.md` (commit `70c7357`). El workflow paralelo no se toca |
+| 2026-12-10 | Wiki `04c` (`K-13`, commit `de3369a`): ciclo de vida **incremental con 2 incrementos**. Incremento 1 (beta, mes 3): `[MOD-01]`, `02`, `04`, `05`, `06`, `07`, `08`, 27/36 RF (75 % ≥ 70 % exigido). Incremento 2 (final, mes 6): `[MOD-03]`, `09`, `10`. Cada incremento recorre los 7 procesos clave de `03a` en secuencia (la arquitectura 6.4.4 solo en el Incremento 1), y los estratégicos y de apoyo son transversales. Consecuencias: en la beta no hay cobro (pagos en Inc. 2) ni apelaciones (Inc. 2). Diagrama `wiki/images/04c-ciclo-vida.png`. Decisiones del usuario: modelo incremental (no paralelo, V ni espiral), beta = núcleo + `[MOD-08]`. Implica el workflow de **flujo único** en `K-14`. Se agrega una nota en las tarjetas `K-15` (EDT) y `K-19` (cronograma) del Project #27 |
+| 2026-12-10 | Wiki `03a` (`K-11`, commit `e4ebe02`): mapa de procesos con 15 procesos de la 12207:2017. Estratégicos: 6.1.2, 6.3.1, 6.3.2, 6.3.4. Clave: 6.4.2, 6.4.4, 6.4.5, 6.4.7, 6.4.8, 6.4.9, 6.4.11. Apoyo: 6.1.1, 6.3.5, 6.3.8, 6.2.2. Cada uno con justificación y Entradas/Actividades/Salidas/Recursos, más la lista de no seleccionados con su motivo. Diagrama en franjas (`wiki/images/03a-mapa-procesos.png`, con el código Mermaid en la página). Decisiones del usuario: selección compacta, nombres y cláusulas de 2017, texto sin cursiva, se reemplazan las instrucciones de la plantilla. Insumo para `K-13` (`04c`) y `K-14` (workflow con los 7 procesos clave) |
+| 2026-12-10 | GitHub Issues (`K-06`): `@saandrader19` crea 8 RF y 3 RNF como sub-issues, asignados a él y en Project #22. `#5 [MOD-04]`: `#55 [RF-29]` programación, `#56 [RF-30]` examen adaptativo, `#57 [RF-31]` autoguardado 5 s, `#58 [RF-32]` temporizador/finalización/cierres, `#65 [RNF-18]` pérdida ≤ 5 s. `#6 [MOD-05]`: `#59 [RF-33]` aviso y cámara, `#60 [RF-34]` bloqueo de pestaña, `#61 [RF-35]` reconocimiento facial y gestos, `#62 [RF-36]` nota 0 al 3.er evento, `#63 [RNF-16]` sobrecarga ≤ 300 ms, `#64 [RNF-17]` confidencialidad. Decisiones del usuario: 8 RF agrupados; «adaptativo» = dificultad adaptativa (empieza en media, sube con acierto y baja con error solo en opción múltiple; las abiertas no cambian el nivel; usa niveles de `RF-21`). Total: 36 RF (meta ≥ 30 cumplida). Siguiente numeración libre: `[RF-37]` y `[RNF-19]` |
+| 2026-12-10 | Tablero: se crea el GitHub Project #27 *Kanban Equipo — grupo-27* (privado, vinculado al repo) con las 31 tarjetas como draft items: `Status` Por hacer / En progreso / En revisión / Hecho, campo `Prioridad` y encargados como `Assignees`. Se borra `tablero-kanban.md`: el estado de las tareas vive solo en el Project #27 (nueva regla en la sección 1). El Project #22 calificable no se toca |
 | 2026-12-09 | GitHub Issues + `contexto/`: `@sgutierrezbe` crea y vincula como sub-issues sus 8 RF (`#35 [RF-12]`–`#38 [RF-15]` en `#7 [MOD-06]`; `#39 [RF-16]`–`#42 [RF-19]` en `#8 [MOD-07]`) y 2 RNF específicos (`#43 [RNF-13]` ≤ 3 clics en verificación y `#44 [RNF-14]` unicidad de códigos, sin métricas de IA, en `#8 [MOD-07]`); siguiente numeración libre: `[RF-20]` y `[RNF-15]`. Se sincronizan `plan-entrega-1.md`, `tablero-kanban.md`, `guia-procertify.md` y `guia-interactiva-procertify.html` |
 | 2026-12-09 | `contexto/`: se agregan al repo principal `guia-interactiva-procertify.html` (versión multi-integrante con filtro para los 4, árbol vivo de los 11 módulos y `PROJECT_STATE` estructurado) y `guia-procertify.md` (con árbol Mermaid visible en GitHub); se añade en `contexto-proyecto.md` la regla para que todo agente actualice ambos archivos al revisar o completar avances |
 | 2026-12-08 | GitHub Issues + `contexto/`: `@pdanna632` crea y vincula como sub-issues en Project #22 sus 11 RF consecutivos (`#12 [RF-01]`–`#22 [RF-11]` en `#2 [MOD-01]`, `#10 [MOD-09]`, `#11 [MOD-10]`) y los 12 RNF transversales (`#23 [RNF-01]`–`#34 [RNF-12]` en `#1 [MOD-00]`); se documenta continuar numeración desde `[RF-12]` y `[RNF-13]` |
