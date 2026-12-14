@@ -25,7 +25,7 @@
 ## Proceso: 6.4.5 Definición del diseño
 
 - **Entradas:** Descripción de la arquitectura, `[RF]` de los módulos del incremento, RNF de usabilidad y accesibilidad
-- **Actividades:** Diseñar cada microservicio del incremento; diseñar el modelo de datos SQL; diseñar la interfaz en React según WCAG AA (`RNF-10`) y la meta SUS > 80 (`RNF-07`)
+- **Actividades:** Diseñar cada microservicio del incremento; diseñar el modelo de datos SQL; diseñar la interfaz en React según WCAG AA (`RNF-10`) y la meta SUS ≥ 80 (`RNF-07`)
 - **Salidas:** Especificaciones de diseño por módulo, modelo de datos, prototipos de interfaz
 - **Recursos:** Integrantes con rol técnico, herramientas de diseño y prototipado
 
