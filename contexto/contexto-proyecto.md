@@ -1,7 +1,7 @@
 # Contexto del proyecto — Entregas 1 y 2 (Grupo 27)
 
 > Archivo de contexto de trabajo. Se actualiza a medida que avanza el proyecto.
-> Última actualización: 2026-12-10.
+> Última actualización: 2026-12-13.
 
 ---
 
@@ -235,7 +235,7 @@ Estado comparado contra `wiki-plantillas/` (✅ con contenido del equipo, 🟡 p
 | 4 | `04a-Tailoring-Normativo-Planificacion-Proyecto` | — | Material de referencia; no se edita |
 | 4 | `04b-Declaracion-Alcance` | 🟡 | Objetivos, restricciones y alcance alineados (≤ 300 ms antifraude, pasarela externa en alcance / desarrollo propio fuera de alcance, encuesta 1 h); falta imagen EDT |
 | 4 | `04c-Modelo-Ciclo-Vida` | ⬜ | |
-| 5 | `05a-Intro-Gestion-Riesgos` + issues `[RSG-XX]` | 🟡 | `05a` tailoring T5 hecho; 9 de 17 riesgos creados (`#66`–`#70` de `@saandrader19` y `#71`–`#74` de `@pdanna632`); faltan `K-18b` (`@jangelz-unal`) y `K-18c` (`@sgutierrezbe`) + narrativa de `05a` |
+| 5 | `05a-Intro-Gestion-Riesgos` + issues `[RSG-XX]` | 🟡 | `05a` tailoring T5 hecho; **17 de 17 riesgos creados** (`#66`–`#70` `@saandrader19`, `#71`–`#74` `@pdanna632`, `#75`–`#78` `@sgutierrezbe`, `#79`–`#82` `@jangelz-unal`); solo falta la narrativa de `05a` |
 | 6 | `06a-Intro-Estimacion` (FPA + Planning Poker) | ⬜ | |
 | 6 | Cronograma (Milestones + `[ACT-XX]` + Roadmap) | ⬜ | Sin milestones ni actividades |
 | 6 | `06b-Presupuesto-Curva-S` | ⬜ | |
@@ -345,6 +345,7 @@ gh label list -R $R
 
 | Fecha | Cambio |
 |---|---|
+| 2026-12-13 | Registro de riesgos (`K-18b` y `K-18c`): `@sgutierrezbe` crea `#75 [RSG-05]`, `#76 [RSG-07]`, `#77 [RSG-10]` y `#78 [RSG-16]`; `@jangelz-unal` crea `#79 [RSG-03]`, `#80 [RSG-04]`, `#81 [RSG-14]` y `#82 [RSG-17]` (label `riesgo`, Assignee propio, agregados a Project #22) y se pasa `K-18b` a *Hecho* en Project #27. Total: **17 de 17 `[RSG]` creados** (82 issues totales); solo falta cerrar la narrativa de `05a` |
 | 2026-12-10 | Registro de riesgos (`K-18a`): `@pdanna632` crea sus 4 riesgos `#71 [RSG-09]`, `#72 [RSG-11]`, `#73 [RSG-13]` y `#74 [RSG-15]` (label `riesgo`, Assignee `@pdanna632`, agregados a Project #22) y pasa `K-18a` a *Hecho* en Project #27. Total: 9 de 17 `[RSG]` creados (74 issues totales); faltan `K-18b` (Juan Pablo) y `K-18c` (Samuel G.) |
 | 2026-12-10 | Registro de riesgos (`K-18`): el usuario aprueba 17 riesgos propuestos (15 amenazas + 2 oportunidades `[RSG-16]`, `[RSG-17]`), numerados por nivel (altos 01–07, medios 08–15). Cada integrante crea los suyos desde su cuenta (evidencia §1.4). `@saandrader19` crea #66 `[RSG-01]`, #67 `[RSG-02]`, #68 `[RSG-06]`, #69 `[RSG-08]` y #70 `[RSG-12]` (label `riesgo`, Project #22, Assignee propio; nivel P × I en el plan de acción). Los textos listos de los demás quedan en las tarjetas `K-18a` (Danna: 09, 11, 13, 15), `K-18b` (Juan Pablo: 03, 04, 14, 17) y `K-18c` (Samuel G.: 05, 07, 10, 16) del Project #27. `K-18` en *En progreso*; la narrativa de `05a` (sección 3) se escribe cuando estén los 17 |
 | 2026-12-10 | Wiki `05a` (`K-08`, parte T5, commit `8c00f4c`): tailoring de 12207 6.3.4 (texto de la norma aportado por el usuario; citas en traducción al español, como `04a`), CMMI GG 2 (GP 2.2, 2.3, 2.4, 2.6, 2.7, 2.8) y RSKM (SG 1–3; SP 3.2 no aplica). Decisiones del usuario: se aplican a), b) y c) completas (b)3) parcial); d)2) no aplica (ejecución); e) parcial (plan de monitoreo); se **incluyen 1–2 oportunidades** (como O1 del ejemplo de clase; en el issue, «Aceptar» + plan Explotar/Mejorar/Compartir); escala de **3 niveles del formulario *Riesgo*** (obligatorio por rúbrica) en lugar de la de 1 a 5 de clase: nivel P × I de 1 a 9, bajo 1–2, medio 3–4 (revisión cada 15 días), alto 6–9 (revisión semanal). La sección 3 (narrativa) queda para `K-18`. `K-08` en *En progreso* con nota: falta la parte T6 (`06a`) de `@jangelz-unal` |
